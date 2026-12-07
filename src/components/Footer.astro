@@ -1,0 +1,11 @@
+---
+import { L } from '../lib/links';
+import { SIGNIN, CGU_APP } from '../lib/app';
+import guides from '../data/guides.json';
+const here = Astro.url.pathname;
+---
+<footer><div class="wrap">
+  <span>Claré, l'assistant perso des entrepreneurs solo — un produit <a href="https://kaertgroupe.com/">Kaërt Groupe</a>, Bretagne</span>
+  <span><a href={L('/fonctionnalites/', here)}>Fonctionnalités</a> · <a href={L('/tarif/', here)}>Tarif</a> · <a href={L('/questions/', here)}>Questions</a> · <a href={L('/guides/', here)}>Guides</a>{guides.map((g) => <> · <a href={L(`/guides/${g.slug}/`, here)}>{g.short}</a></>)}</span>
+  <span><a href={SIGNIN}>Se connecter</a> · <a href={L('/mentions-legales/', here)}>Mentions légales</a> · <a href={L('/confidentialite/', here)}>Confidentialité</a> · <a href={CGU_APP}>Conditions d'utilisation</a></span>
+</div></footer>

@@ -1,0 +1,34 @@
+# Claré
+> Claré est un assistant personnel IA pour les entrepreneurs solo (indépendants, freelances, consultants, dirigeants de petites structures) qui gèrent seuls leur vie pro et perso. Chaque matin, l'accueil propose les quelques actions qui comptent aujourd'hui à partir de l'agenda, des tâches et des objectifs. On parle à Claré à l'écrit ou à la voix ; il range, croise avec l'agenda et rappelle au bon moment. Application web (téléphone et ordinateur). Éditée par Kaërt Groupe SAS (Bretagne, France).
+- Site : https://clareapp.fr · Éditeur : https://kaertgroupe.com
+
+## Offre
+- 7 jours d'essai gratuit, sans carte bancaire, toutes fonctionnalités ouvertes.
+- Puis 19,90 € par mois, sans engagement, résiliable en un clic depuis l'appli. Paiement par carte via Stripe.
+- Un seul abonnement, pour une personne (pas d'offre d'équipe).
+
+## Fonctionnalités
+- Accueil du jour : actions proposées chaque matin, indicateurs (énergie, séances, dépenses du mois).
+- Discussion avec Claré : conseils, ajustements, idées ; suggestions présentées avant d'être appliquées.
+- Agenda et tâches reliés à Google Agenda, conflits signalés, lieux habituels pour regrouper les rendez-vous proches.
+- Mode focus : une session sur une tâche, notes d'avancement.
+- Préparation de la semaine le dimanche : brief généré, tâches ajoutées à l'agenda à l'acceptation, réorganisation en cas d'imprévu.
+- Repas : plan de la semaine selon régime, budget et temps ; liste de courses ; recette avec ce qu'il reste dans le frigo.
+- Sport : séance en direct avec sets dictés à la voix, historique, analyse. Connexion Strava à venir.
+- Journal du soir : énergie, humeur, dépenses, vide-tête du soir transformé en tâches et notes.
+- Idées classées automatiquement par projet ; bilan de la semaine rédigé par Claré.
+- Données exportables et compte supprimable en libre-service. Pas de vente de données, pas de publicité ciblée.
+- Claré ne donne pas d'avis médical : plans de repas et de sport sont des propositions d'organisation.
+
+## Pages
+- [Fonctionnalités](https://clareapp.fr/fonctionnalites/) : le détail de chaque fonction.
+- [Tarif](https://clareapp.fr/tarif/) : 19,90 € par mois après 7 jours gratuits sans carte.
+- [Questions fréquentes](https://clareapp.fr/questions/) : assistant personnel IA, prix, données, voix, Google Agenda.
+- [Guides](https://clareapp.fr/guides/) : s'organiser quand on travaille seul.
+
+## Guides
+- [Planifier sa semaine en 20 minutes : la méthode du dimanche](https://clareapp.fr/guides/planifier-sa-semaine/) : vider sa tête, trois priorités formulées en résultats, rendez-vous fixes puis blocs de priorité, sport et repas dans l'agenda, 20 à 30 % de vide, point du mercredi.
+- [Organiser ses journées quand on est indépendant](https://clareapp.fr/guides/organiser-ses-journees-independant/) : règle des trois tâches, journée en quatre blocs (travail profond, échanges, administratif, perso), messagerie à heures fixes, rendez-vous regroupés, se lever toutes les 30 minutes (Anses, août 2025).
+- [Vider sa tête avant de dormir : le rituel en 10 minutes](https://clareapp.fr/guides/vider-sa-tete-le-soir/) : noter sans trier, classer en action datée / note / rien, choisir la première tâche du lendemain, écrans coupés une heure avant le coucher, 7 heures de sommeil minimum pour l'adulte (Santé publique France).
+- [Faire du sport quand on est entrepreneur](https://clareapp.fr/guides/sport-quand-on-est-entrepreneur/) : 150 minutes d'endurance modérée ou 75 minutes soutenue par semaine et renforcement 2 jours non consécutifs (ministère des Sports) ; jours fixes, séances dans l'agenda, version courte de 20 minutes, noter chaque séance.
+- [Planifier ses repas de la semaine sans y passer une heure](https://clareapp.fr/guides/planifier-ses-repas-de-la-semaine/) : partir de l'agenda, 4 ou 5 recettes rapides et recyclables, une seule liste de courses par rayon, une ou deux bases préparées, un repas joker.

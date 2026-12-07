@@ -1,0 +1,11 @@
+{
+  "title": "Fonctionnalités de Claré, l'appli d'organisation perso",
+  "description": "Ce que fait Claré, application d'organisation personnelle avec IA : accueil du jour, agenda Google, focus, repas, sport, idées, préparation de la semaine.",
+  "faq": [
+    ["Claré se connecte-t-il à Google Agenda ?", "Oui. Depuis les réglages, vous reliez votre compte Google : vos événements apparaissent dans l'agenda de Claré, et Claré signale les conflits entre rendez-vous."],
+    ["Peut-on utiliser Claré à la voix ?", "Oui. La dictée vocale est disponible dans l'appli : discussion avec Claré, journal, vide-tête du soir, séance de sport. C'est votre téléphone ou votre navigateur qui transcrit, Claré reçoit le texte."],
+    ["Claré remplace-t-il un nutritionniste ou un coach ?", "Non. Claré propose des plans de repas et des séances selon les objectifs et contraintes que vous lui donnez. Ce sont des propositions d'organisation, pas un avis médical. Pour un problème de santé, parlez-en à un professionnel."],
+    ["Claré se relie-t-il à Strava ?", "La connexion Strava arrive bientôt : vos activités seront reprises automatiquement dans votre journal de sport."],
+    ["Mes données restent-elles à moi ?", "Oui. Vous pouvez exporter toutes vos données ou supprimer votre compte vous-même, depuis les réglages de l'appli."]
+  ]
+}

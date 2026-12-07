@@ -1,0 +1,11 @@
+---
+import { SIGNUP } from '../lib/app';
+interface Props { title?: string; text?: string }
+const { title = 'Essayez Claré pendant 7 jours.', text = "Créez votre compte en une minute, répondez aux quelques questions de départ, et laissez Claré vous proposer votre première journée. Aucune carte bancaire demandée." } = Astro.props;
+---
+<section class="final"><div class="wrap">
+  <h2>{title}</h2>
+  <p>{text}</p>
+  <a class="btn g" href={SIGNUP}>Commencer l'essai gratuit</a>
+  <div class="fine">7 jours gratuits, sans carte · puis 19,90 € / mois, sans engagement</div>
+</div></section>

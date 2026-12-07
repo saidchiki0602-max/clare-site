@@ -1,0 +1,17 @@
+---
+import Base from '../layouts/Base.astro';
+import { CONTACT } from '../lib/app';
+---
+<Base title="Mentions légales — Claré" description="Mentions légales du site clareapp.fr, édité par Kaërt Groupe, en Bretagne." path="/mentions-legales/">
+  <div class="wrap legal">
+    <h1>Mentions légales</h1>
+    <h2>Éditeur</h2>
+    <p>Kaërt Groupe, société par actions simplifiée unipersonnelle (SASU) au capital de 1 000 € — 13 rue de la Basse Ville, 35190 Québriac. Immatriculée au RCS de Rennes sous le numéro 928 700 087 (SIREN). TVA intracommunautaire : FR22928700087. Directeur de la publication : Saïd Chiki, président. Contact : <a href={`mailto:${CONTACT}`}>{CONTACT}</a>.</p>
+    <h2>Hébergement</h2>
+    <p>GitHub, Inc. (GitHub Pages) — 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, États-Unis.</p>
+    <h2>Contenu</h2>
+    <p>Les guides de ce site donnent des repères généraux d'organisation. Ils ne remplacent pas l'avis d'un médecin ou d'un professionnel de santé.</p>
+    <h2>Propriété intellectuelle</h2>
+    <p>Les textes, le nom Claré et l'identité visuelle appartiennent à Kaërt Groupe. Toute reproduction sans autorisation est interdite.</p>
+  </div>
+</Base>

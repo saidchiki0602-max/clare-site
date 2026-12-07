@@ -1,0 +1,18 @@
+---
+import Base from '../layouts/Base.astro';
+import Faq from '../components/Faq.astro';
+import Final from '../components/Final.astro';
+import { L } from '../lib/links';
+import { PRIVACY_APP } from '../lib/app';
+import d from '../data/pages/questions.json';
+const here = Astro.url.pathname;
+---
+<Base title={d.title} description={d.description} path="/questions/">
+  <header class="ghero"><div class="wrap">
+    <div class="lbl">Questions</div>
+    <h1>Questions fréquentes sur Claré, votre assistant personnel</h1>
+    <p class="lead">Les réponses courtes aux questions qu'on nous pose le plus. Une autre question ? Écrivez-nous depuis l'appli, ou consultez les <a href={L('/fonctionnalites/', here)} style="color:var(--gold)">fonctionnalités</a> et la <a href={PRIVACY_APP} style="color:var(--gold)">politique de confidentialité</a>.</p>
+  </div></header>
+  <Faq items={d.faq as [string, string][]} title="Les questions qu'on nous pose" />
+  <Final />
+</Base>

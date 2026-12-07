@@ -1,0 +1,56 @@
+---
+import '../styles/global.css';
+import Nav from '../components/Nav.astro';
+import Footer from '../components/Footer.astro';
+interface Props { title: string; description: string; path?: string; noindex?: boolean; }
+const { title, description, path = '/', noindex = false } = Astro.props;
+const site = 'https://clareapp.fr';
+const url = site + path;
+// Search Console : code de vérification (balise HTML) dans le secret GitHub PUBLIC_GSC_TOKEN, puis republier.
+const GSC = import.meta.env.PUBLIC_GSC_TOKEN || '';
+---
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>{title}</title>
+  <meta name="description" content={description}>
+  <link rel="canonical" href={url}>
+  <meta name="robots" content={noindex ? 'noindex,follow' : 'index,follow'}>
+  {GSC && <meta name="google-site-verification" content={GSC}>}
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Claré">
+  <meta property="og:title" content={title}>
+  <meta property="og:description" content={description}>
+  <meta property="og:url" content={url}>
+  <meta property="og:locale" content="fr_FR">
+  <meta property="og:image" content="https://clareapp.fr/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Claré, l'assistant personnel IA des entrepreneurs solo.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://clareapp.fr/og.png">
+  <meta name="theme-color" content="#1A1F3C">
+  <link rel="icon" href="/favicon.ico" sizes="48x48">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="manifest" href="/manifest.webmanifest">
+  <script type="application/ld+json" set:html={JSON.stringify({
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "Claré",
+    "url": site,
+    "logo": site + "/icon-512.png",
+    "description": "Claré est un assistant personnel IA pour les entrepreneurs solo : journée proposée chaque matin, agenda, tâches, repas, sport, idées et préparation de la semaine, au même endroit.",
+    "parentOrganization": { "@type": "Organization", "name": "Kaërt Groupe", "url": "https://kaertgroupe.com", "address": { "@type": "PostalAddress", "addressRegion": "Bretagne", "addressCountry": "FR" } },
+    "areaServed": "FR"
+  })} />
+  <slot name="head" />
+</head>
+<body>
+  <Nav />
+  <slot />
+  <Footer />
+</body>
+</html>

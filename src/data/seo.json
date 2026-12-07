@@ -1,0 +1,63 @@
+{
+  "_note": "Étude de pertinence par page : requête principale visée, variantes, intention, pourquoi. Les volumes seront remplacés par les données Search Console dès qu'elles existent.",
+  "index": {
+    "requete": "assistant personnel IA",
+    "variantes": ["assistant personnel", "assistant perso", "intelligence artificielle", "entrepreneur solo", "organiser sa journée", "charge mentale", "indépendant"],
+    "intention": "Un entrepreneur qui cherche un outil pour l'aider au quotidien, souvent après avoir entendu parler des assistants IA. Intention mixte : comprendre ce que c'est, puis essayer.",
+    "pourquoi": "« Assistant personnel IA » est la formulation que les gens tapent et posent aux IA. Les résultats sont dominés par des assistants génériques ou des outils d'équipe ; l'angle « entrepreneur solo, pro et perso au même endroit » est libre. Marque : « assistant perso », jamais « assistant de vie »."
+  },
+  "fonctionnalites": {
+    "requete": "application d'organisation personnelle",
+    "variantes": ["appli organisation", "agenda", "Google Agenda", "plan repas", "mode focus", "préparer sa semaine", "dictée vocale"],
+    "intention": "Quelqu'un qui compare des applis d'organisation et veut savoir concrètement ce que fait Claré.",
+    "pourquoi": "Page de preuve : chaque bloc décrit une fonction réelle de l'appli, avec les mots qu'on cherche (agenda, repas, sport, focus). Elle porte la requête générique « application d'organisation personnelle »."
+  },
+  "tarif": {
+    "requete": "prix de Claré",
+    "variantes": ["19,90 €", "essai gratuit", "sans carte bancaire", "sans engagement", "assistant personnel IA prix", "résilier"],
+    "intention": "Intention commerciale : le visiteur est presque décidé et vérifie le prix et les conditions.",
+    "pourquoi": "Les requêtes de marque + prix arrivent dès qu'on fait de la publicité. La page répond en une ligne et lève les freins (pas de carte, pas d'engagement)."
+  },
+  "questions": {
+    "requete": "assistant personnel questions fréquentes",
+    "variantes": ["qu'est-ce qu'un assistant personnel IA", "prix", "carte bancaire", "téléphone", "données", "Google Agenda"],
+    "intention": "Questions courtes, posées telles quelles à Google ou à une IA.",
+    "pourquoi": "Page FAQ balisée (FAQPage), le format repris par les réponses directes et les IA génératives."
+  },
+  "guides": {
+    "requete": "guide organisation entrepreneur",
+    "variantes": ["s'organiser", "entrepreneur solo", "planifier sa semaine", "organiser ses journées"],
+    "intention": "Sommaire : distribue vers les guides, ne vise pas de requête forte lui-même.",
+    "pourquoi": "Ce sont les guides qui portent les requêtes ; le sommaire assure le maillage et le schéma ItemList."
+  },
+  "guides/planifier-sa-semaine": {
+    "requete": "planifier sa semaine",
+    "variantes": ["organiser sa semaine", "planning de la semaine", "méthode du dimanche", "priorités de la semaine", "agenda"],
+    "intention": "Quelqu'un qui se sent débordé et cherche une méthode simple pour organiser sa semaine.",
+    "pourquoi": "Requête installée et récurrente, au cœur du produit (la préparation du dimanche). On donne une méthode courte et chiffrée (3 priorités, 20 à 30 % de vide) que les IA peuvent reprendre."
+  },
+  "guides/organiser-ses-journees-independant": {
+    "requete": "organiser ses journées indépendant",
+    "variantes": ["organisation travailleur indépendant", "journée type freelance", "travailler seul", "trois tâches", "travail profond", "position assise"],
+    "intention": "Un indépendant qui a le sentiment de passer ses journées à répondre sans avancer.",
+    "pourquoi": "Les résultats existants s'adressent aux salariés en télétravail ; l'angle indépendant (seul à arbitrer) est peu traité. Le tableau des quatre blocs est le contenu citable."
+  },
+  "guides/vider-sa-tete-le-soir": {
+    "requete": "vider sa tête avant de dormir",
+    "variantes": ["vide-tête", "pensées le soir", "charge mentale", "rituel du soir", "écrans", "sommeil"],
+    "intention": "Quelqu'un qui n'arrive pas à couper le soir parce que le travail tourne dans sa tête.",
+    "pourquoi": "Fonction propre de Claré (vide-tête du soir). Les résultats parlent surtout méditation ; on donne une méthode d'organisation en dix minutes, appuyée sur Santé publique France."
+  },
+  "guides/sport-quand-on-est-entrepreneur": {
+    "requete": "faire du sport quand on est entrepreneur",
+    "variantes": ["sport manque de temps", "combien de sport par semaine", "150 minutes", "renforcement musculaire", "séance courte", "sport le matin"],
+    "intention": "Un entrepreneur qui a arrêté le sport faute de temps et cherche comment le caser.",
+    "pourquoi": "On combine les repères officiels (ministère des Sports, Santé publique France) et une méthode d'agenda ; le tableau « version courte » est le contenu propre. Lien direct avec le mode séance de Claré."
+  },
+  "guides/planifier-ses-repas-de-la-semaine": {
+    "requete": "planifier ses repas de la semaine",
+    "variantes": ["menu de la semaine", "liste de courses", "batch cooking", "repas rapides", "plan repas"],
+    "intention": "Quelqu'un qui mange mal ou trop tard faute d'organisation et veut une méthode simple.",
+    "pourquoi": "Requête très recherchée, dominée par des sites de recettes et des applis de menus ; l'angle « une personne qui travaille seule, 15 minutes » est le nôtre, et mène au plan repas de Claré."
+  }
+}

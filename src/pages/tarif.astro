@@ -1,0 +1,51 @@
+---
+import Base from '../layouts/Base.astro';
+import Faq from '../components/Faq.astro';
+import Final from '../components/Final.astro';
+import { L } from '../lib/links';
+import { SIGNUP } from '../lib/app';
+import d from '../data/pages/tarif.json';
+const here = Astro.url.pathname;
+const offer = { "@context": "https://schema.org", "@type": "Product", name: "Claré — abonnement mensuel", description: "Assistant personnel IA pour entrepreneurs solo. 7 jours d'essai gratuit sans carte bancaire, puis abonnement mensuel sans engagement.", brand: { "@type": "Brand", name: "Claré" }, offers: { "@type": "Offer", price: "19.90", priceCurrency: "EUR", url: "https://clareapp.fr/tarif/", availability: "https://schema.org/InStock" } };
+---
+<Base title={d.title} description={d.description} path="/tarif/">
+  <script type="application/ld+json" slot="head" set:html={JSON.stringify(offer)} />
+  <header class="ghero"><div class="wrap">
+    <div class="lbl">Tarif</div>
+    <h1>Le prix de Claré : 19,90 € par mois, après 7 jours gratuits</h1>
+    <p class="lead">Un seul abonnement, toutes les fonctionnalités, sans engagement. L'essai de 7 jours ne demande aucune carte bancaire : vous décidez à la fin, en connaissance de cause.</p>
+  </div></header>
+  <section><div class="wrap split">
+    <div class="price">
+      <div class="lbl">Claré · mensuel</div>
+      <div class="amt">19,90 € <small>/ mois</small></div>
+      <ul>
+        <li>7 jours d'essai gratuit, sans carte bancaire</li>
+        <li>Accueil du jour et discussion avec Claré</li>
+        <li>Agenda relié à Google Agenda, tâches, focus, lieux</li>
+        <li>Préparation de la semaine et bilan hebdomadaire</li>
+        <li>Plan repas, recettes, liste de courses</li>
+        <li>Séances de sport en direct, journal, idées</li>
+        <li>Dictée vocale partout</li>
+        <li>Sans engagement, résiliable en un clic</li>
+      </ul>
+      <a class="btn p" href={SIGNUP}>Commencer l'essai gratuit</a>
+      <div class="fine">Paiement par carte via Stripe, uniquement si vous continuez.</div>
+    </div>
+    <div>
+      <h2 style="font-size:clamp(1.5rem,2.8vw,2rem)">Ce que représente le prix d'un assistant personnel IA</h2>
+      <p class="sub" style="margin-top:14px">19,90 € par mois, c'est environ 66 centimes par jour. Une assistante administrative indépendante se facture à l'heure ; Claré, lui, est là chaque matin, chaque soir et chaque dimanche, pour le prix d'un déjeuner par mois.</p>
+      <p class="sub" style="margin-top:14px">Il ne remplace pas une personne pour tout : il ne passe pas vos appels et ne tient pas votre comptabilité. Il fait autre chose, que personne ne fait pour un entrepreneur solo : garder le fil de vos journées et vous ressortir la bonne action au bon moment.</p>
+      <h3 style="margin-top:28px;font-size:1.25rem">Comment se passe l'essai</h3>
+      <ol class="steps" style="margin-top:16px">
+        <li><b>Vous créez votre compte</b><span>Une adresse e-mail et un mot de passe. Pas de carte.</span></li>
+        <li><b>Vous faites connaissance</b><span>Quelques questions sur votre activité et vos objectifs.</span></li>
+        <li><b>Vous utilisez tout pendant 7 jours</b><span>Aucune fonctionnalité bridée.</span></li>
+        <li><b>Vous décidez</b><span>Vous vous abonnez pour continuer, ou vous arrêtez là, sans rien payer.</span></li>
+      </ol>
+      <p style="margin-top:18px"><a href={L('/fonctionnalites/', here)} style="color:var(--navy3);font-weight:700">Voir le détail des fonctionnalités →</a></p>
+    </div>
+  </div></section>
+  <Faq items={d.faq as [string, string][]} title="Questions sur le prix" />
+  <Final />
+</Base>

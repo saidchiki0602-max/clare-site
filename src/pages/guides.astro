@@ -1,0 +1,23 @@
+---
+import Base from '../layouts/Base.astro';
+import Faq from '../components/Faq.astro';
+import { L } from '../lib/links';
+import { SIGNUP } from '../lib/app';
+import guides from '../data/guides.json';
+import d from '../data/pages/guides.json';
+const here = Astro.url.pathname;
+const list = { "@context": "https://schema.org", "@type": "ItemList", itemListElement: guides.map((g, i) => ({ "@type": "ListItem", position: i + 1, url: `https://clareapp.fr/guides/${g.slug}/`, name: g.title })) };
+---
+<Base title={d.title} description={d.description} path="/guides/">
+  <script type="application/ld+json" slot="head" set:html={JSON.stringify(list)} />
+  <header class="ghero"><div class="wrap">
+    <div class="lbl">Guides</div>
+    <h1>{d.h1}</h1>
+    <p class="lead">{d.lead}</p>
+  </div></header>
+  <section><div class="wrap">
+    <div class="gl">{guides.map((g) => <a href={L(`/guides/${g.slug}/`, here)}><b>{g.title}</b><span>{g.teaser}</span></a>)}</div>
+    <div class="cta-g" style="margin-top:40px"><div><h3>Ces méthodes, appliquées pour vous</h3><p>Claré prépare votre semaine, propose vos actions du jour et range ce que vous lui dictez le soir. 7 jours d'essai, sans carte.</p></div><a class="btn g" href={SIGNUP}>Essayer Claré</a></div>
+  </div></section>
+  <Faq items={d.faq as [string, string][]} title="À propos de ces guides" />
+</Base>

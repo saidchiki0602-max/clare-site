@@ -1,0 +1,118 @@
+---
+// Accueil : promesse, problème, une journée avec Claré, ce qu'il fait, comment il apprend, tarif, guides, FAQ.
+import Base from '../layouts/Base.astro';
+import Faq from '../components/Faq.astro';
+import Final from '../components/Final.astro';
+import { L } from '../lib/links';
+import { SIGNUP } from '../lib/app';
+import d from '../data/pages/index.json';
+import guides from '../data/guides.json';
+const here = Astro.url.pathname;
+const app = { "@context": "https://schema.org", "@type": "SoftwareApplication", name: "Claré", applicationCategory: "LifestyleApplication", operatingSystem: "Web, iOS, Android (navigateur)", url: "https://clareapp.fr/", inLanguage: "fr-FR", description: d.app, offers: [ { "@type": "Offer", price: "19.90", priceCurrency: "EUR", name: "Abonnement Claré mensuel, sans engagement, après 7 jours d'essai gratuit" } ], publisher: { "@type": "Organization", name: "Kaërt Groupe", url: "https://kaertgroupe.com" } };
+---
+<Base title={d.title} description={d.description} path="/">
+<script type="application/ld+json" slot="head" set:html={JSON.stringify(app)} />
+<header class="hero"><div class="wrap">
+  <div>
+    <div class="lbl">Pour ceux qui travaillent seuls</div>
+    <h1 style="margin-top:14px">Vous portez tout seul. <em>Claré</em> porte la liste.<span style="display:block;font-family:var(--body);font-size:max(16px,.36em);font-weight:600;letter-spacing:0;color:rgba(255,255,255,.88);margin-top:16px;line-height:1.4">L'assistant personnel IA des entrepreneurs solo, pour le pro comme pour le perso.</span></h1>
+    <p>Chaque matin, il vous propose les quelques actions qui comptent aujourd'hui — rendez-vous, tâches, repas, sport — et il se souvient de tout le reste à votre place.</p>
+    <div class="cta"><a class="btn g" href={SIGNUP}>Essayer gratuitement 7 jours</a><a class="btn gh" href={L('/fonctionnalites/', here)}>Voir ce qu'il fait</a></div>
+    <div class="fine"><b>Sans carte bancaire</b> · puis 19,90 € / mois, sans engagement · sur téléphone et ordinateur</div>
+  </div>
+  <div class="ph" aria-hidden="true">
+    <div class="top"><b>Bonjour Camille</b><span>mardi · 7 h 42</span></div>
+    <div class="intro">Pas besoin de tout explorer : voilà le chemin le plus court.</div>
+    <div class="ac nv"><div class="ic">◎</div><div><b>Rendez-vous client à 10 h</b><small>Café de la Gare. Rien d'autre avant midi.</small></div><span class="go">Voir</span></div>
+    <div class="ac"><div class="ic">✓</div><div><b>Relancer la proposition envoyée jeudi</b><small>Tâche du jour · 5 minutes.</small></div><span class="go">Faire</span></div>
+    <div class="ac"><div class="ic">🍽</div><div><b>Midi : bowl poulet, riz, crudités</b><small>15 minutes. C'est dans ton plan de la semaine.</small></div><span class="go">Recette</span></div>
+    <div class="ac"><div class="ic">💪</div><div><b>Séance haut du corps · 40 min</b><small>Tu avais prévu mardi, jeudi, samedi.</small></div><span class="go">Lancer</span></div>
+    <div class="mic"><i>●</i>« Note : rappeler l'expert-comptable vendredi… »</div>
+  </div>
+</div></header>
+
+<div class="band"><div class="wrap">
+  <span><b>1 écran</b> le matin : ce qui compte aujourd'hui</span>
+  <span><b>Dictée vocale</b> partout dans l'appli</span>
+  <span><b>Le dimanche</b>, votre semaine préparée</span>
+  <span><b>7 jours</b> d'essai, sans carte</span>
+</div></div>
+
+<section id="pourquoi"><div class="wrap split">
+  <div>
+    <div class="lbl">Pourquoi un assistant personnel</div>
+    <h2 style="margin-top:12px">Quand on est seul, la charge mentale ne s'arrête jamais.</h2>
+  </div>
+  <div>
+    <p class="sub">Les clients, les relances, les factures, les rendez-vous, les courses, le sport qu'on remet à demain, l'idée notée nulle part… Un salarié a une équipe, un manager, des horaires. Un entrepreneur solo a sa tête — et elle déborde.</p>
+    <p class="sub" style="margin-top:16px">Claré ne vous ajoute pas un logiciel de plus à remplir. Vous lui dites les choses comme elles viennent, à l'écrit ou à la voix. Il range, il croise avec votre agenda, et il vous ressort la bonne chose au bon moment.</p>
+  </div>
+</div></section>
+
+<section class="dark" id="journee"><div class="wrap">
+  <div class="lbl">Une journée avec Claré</div>
+  <h2 style="margin-top:12px">De 7 h à 22 h, il garde le fil pour vous.</h2>
+  <div class="day">
+    <div class="st"><div class="hr">Le matin</div><h3 style="color:#fff">Votre journée, déjà triée</h3><p style="color:rgba(255,255,255,.74)">L'accueil vous montre les quelques actions du jour, pas une liste de quarante tâches. Rendez-vous, relances, séance de sport, repas : chaque carte mène directement à ce qu'il faut faire.</p></div>
+    <div class="st"><div class="hr">En journée</div><h3 style="color:#fff">Concentré sur une chose à la fois</h3><p style="color:rgba(255,255,255,.74)">Le mode focus lance une session sur une tâche et garde vos notes d'avancement. L'agenda se synchronise avec Google Agenda, et Claré regroupe les rendez-vous proches pour vous éviter les allers-retours.</p></div>
+    <div class="st"><div class="hr">À midi</div><h3 style="color:#fff">Manger correctement sans y penser</h3><p style="color:rgba(255,255,255,.74)">Un plan repas pour la semaine, selon votre régime, votre budget et le temps que vous avez. Ou dites ce qu'il reste dans le frigo : Claré propose une recette.</p></div>
+    <div class="st"><div class="hr">Le soir</div><h3 style="color:#fff">Vider sa tête avant de dormir</h3><p style="color:rgba(255,255,255,.74)">Le vide-tête du soir : vous dictez ce qui tourne en boucle, Claré le transforme en tâches et en notes. Vous notez votre énergie, votre humeur, vos dépenses du jour en quelques secondes.</p></div>
+    <div class="st"><div class="hr">Le dimanche</div><h3 style="color:#fff">La semaine prête en dix minutes</h3><p style="color:rgba(255,255,255,.74)">Vous donnez vos priorités et vos contraintes. Claré prépare un brief de semaine ; vous l'acceptez, et ses tâches arrivent dans votre agenda.</p></div>
+  </div>
+</div></section>
+
+<section id="fonctions"><div class="wrap">
+  <div class="lbl">Ce que fait Claré</div>
+  <h2 style="margin-top:12px">Tout votre quotidien d'entrepreneur, au même endroit.</h2>
+  <div class="g4">
+    <div class="c"><div class="ic">☀️</div><h3>Accueil du jour</h3><p>Les actions qui comptent aujourd'hui, proposées chaque matin.</p></div>
+    <div class="c"><div class="ic">💬</div><h3>Parler à Claré</h3><p>Posez une question, demandez un conseil, faites ajuster votre journée.</p></div>
+    <div class="c"><div class="ic">📅</div><h3>Agenda et tâches</h3><p>Relié à Google Agenda, avec les conflits signalés.</p></div>
+    <div class="c"><div class="ic">🎯</div><h3>Mode focus</h3><p>Une tâche, une session, vos notes d'avancement.</p></div>
+    <div class="c"><div class="ic">🥗</div><h3>Repas et recettes</h3><p>Plan de la semaine, liste de courses, recette avec ce que vous avez.</p></div>
+    <div class="c"><div class="ic">🏋️</div><h3>Sport</h3><p>Séance en direct, sets dictés à la voix, historique.</p></div>
+    <div class="c"><div class="ic">💡</div><h3>Idées</h3><p>Notez tout, Claré classe automatiquement par projet.</p></div>
+    <div class="c"><div class="ic">📊</div><h3>Bilan de semaine</h3><p>Vos actions face à vos objectifs, sans culpabiliser.</p></div>
+  </div>
+  <p style="margin-top:26px"><a class="btn s" href={L('/fonctionnalites/', here)}>Toutes les fonctionnalités</a></p>
+</div></section>
+
+<section style="background:var(--bg1);border-block:1px solid var(--line)"><div class="wrap split">
+  <div>
+    <div class="lbl">Il vous connaît</div>
+    <h2 style="margin-top:12px">Cinq minutes pour faire connaissance, des semaines de temps gagné.</h2>
+    <p class="sub" style="margin-top:16px">Au départ, Claré vous pose quelques questions. Plus il vous connaît, plus ses propositions tombent juste.</p>
+  </div>
+  <ol class="steps">
+    <li><b>Votre situation</b><span>Votre activité, votre façon de travailler, ce qui vous pèse le plus au quotidien.</span></li>
+    <li><b>Vos objectifs</b><span>Sport, alimentation, régime, jours d'entraînement, temps pour cuisiner, budget courses.</span></li>
+    <li><b>Vos lieux, quand vous voulez</b><span>Domicile, bureau, lieux habituels : Claré regroupe vos rendez-vous proches.</span></li>
+    <li><b>Votre première journée</b><span>L'accueil vous propose déjà vos premières actions.</span></li>
+  </ol>
+</div></section>
+
+<section id="tarif"><div class="wrap split">
+  <div>
+    <div class="lbl">Tarif</div>
+    <h2 style="margin-top:12px">Moins cher qu'une heure d'assistante. Disponible tous les jours.</h2>
+    <p class="sub" style="margin-top:16px">Un seul abonnement, toutes les fonctionnalités. Vous essayez d'abord : rien n'est prélevé pendant l'essai, et aucune carte n'est demandée pour le commencer.</p>
+    <p style="margin-top:18px"><a href={L('/tarif/', here)} style="color:var(--navy3);font-weight:700">Le détail du tarif →</a></p>
+  </div>
+  <div class="price">
+    <div class="lbl">Claré</div>
+    <div class="amt">19,90 € <small>/ mois</small></div>
+    <ul><li>7 jours d'essai gratuit, sans carte bancaire</li><li>Toutes les fonctionnalités, sans palier</li><li>Sans engagement, résiliable en un clic</li><li>Export et suppression de vos données dans les réglages</li></ul>
+    <a class="btn p" href={SIGNUP}>Commencer l'essai gratuit</a>
+    <div class="fine">Paiement sécurisé par Stripe, uniquement si vous décidez de continuer.</div>
+  </div>
+</div></section>
+
+<section style="padding-top:0"><div class="wrap">
+  <div class="lbl">Guides</div>
+  <h2 style="margin-top:12px">S'organiser quand on travaille seul</h2>
+  <div class="gl" style="margin-top:28px">{guides.map((g) => <a href={L(`/guides/${g.slug}/`, here)}><b>{g.title}</b><span>{g.teaser}</span></a>)}</div>
+</div></section>
+
+<Faq items={d.faq as [string, string][]} title="Claré en quatre questions" />
+<Final />
+</Base>

@@ -1,0 +1,15 @@
+---
+import Base from '../layouts/Base.astro';
+import { CONTACT, PRIVACY_APP } from '../lib/app';
+---
+<Base title="Confidentialité — Claré" description="Ce que le site clareapp.fr collecte : rien. Pas de cookie publicitaire, pas de mesure d'audience. Les données de l'appli ont leur propre politique." path="/confidentialite/">
+  <div class="wrap legal">
+    <h1>Confidentialité</h1>
+    <h2>Ce site ne collecte rien</h2>
+    <p>Le site clareapp.fr présente Claré. Il ne contient aucun formulaire, ne dépose aucun cookie publicitaire et n'utilise aucune mesure d'audience à ce jour. Si une mesure d'audience est ajoutée, ce sera une mesure sans cookie qui ne permet pas de vous identifier, et cette page sera mise à jour.</p>
+    <h2>L'application Claré</h2>
+    <p>Quand vous créez un compte, vos données sont traitées par l'application Claré, selon sa propre <a href={PRIVACY_APP}>politique de confidentialité</a> : quelles données, pourquoi, quels prestataires, combien de temps, et comment exporter ou supprimer votre compte depuis les réglages.</p>
+    <h2>Responsable et contact</h2>
+    <p>Kaërt Groupe (SASU), 13 rue de la Basse Ville, 35190 Québriac. Contact : <a href={`mailto:${CONTACT}`}>{CONTACT}</a>. Vous pouvez aussi adresser une réclamation à la CNIL (cnil.fr).</p>
+  </div>
+</Base>
