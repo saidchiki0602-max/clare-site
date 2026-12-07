@@ -2,62 +2,187 @@
   "_note": "Étude de pertinence par page : requête principale visée, variantes, intention, pourquoi. Les volumes seront remplacés par les données Search Console dès qu'elles existent.",
   "index": {
     "requete": "assistant personnel IA",
-    "variantes": ["assistant personnel", "assistant perso", "intelligence artificielle", "entrepreneur solo", "organiser sa journée", "charge mentale", "indépendant"],
+    "variantes": [
+      "assistant IA",
+      "assistant personnel",
+      "assistant perso",
+      "entrepreneur solo",
+      "charge mentale",
+      "alternative à ChatGPT"
+    ],
     "intention": "Un entrepreneur qui cherche un outil pour l'aider au quotidien, souvent après avoir entendu parler des assistants IA. Intention mixte : comprendre ce que c'est, puis essayer.",
-    "pourquoi": "« Assistant personnel IA » est la formulation que les gens tapent et posent aux IA. Les résultats sont dominés par des assistants génériques ou des outils d'équipe ; l'angle « entrepreneur solo, pro et perso au même endroit » est libre. Marque : « assistant perso », jamais « assistant de vie »."
+    "pourquoi": "« assistant personnel ia » : 100-1 000 recherches/mois, « assistant ia » : 1 000-10 000, concurrence moyenne. L'angle entrepreneur solo, pro et perso, est libre. Volumes : planificateur de mots-clés Google, 7 déc. 2026."
   },
   "fonctionnalites": {
-    "requete": "application d'organisation personnelle",
-    "variantes": ["appli organisation", "agenda", "Google Agenda", "plan repas", "mode focus", "préparer sa semaine", "dictée vocale"],
+    "requete": "application organisation",
+    "variantes": [
+      "application d'organisation personnelle",
+      "agenda en ligne",
+      "to do list",
+      "plan repas",
+      "mode focus",
+      "dictée vocale"
+    ],
     "intention": "Quelqu'un qui compare des applis d'organisation et veut savoir concrètement ce que fait Claré.",
-    "pourquoi": "Page de preuve : chaque bloc décrit une fonction réelle de l'appli, avec les mots qu'on cherche (agenda, repas, sport, focus). Elle porte la requête générique « application d'organisation personnelle »."
+    "pourquoi": "« application organisation » : 100-1 000/mois ; « agenda en ligne » 1 000-10 000 et « to do list » 10 000-100 000 en variantes. Volumes : planificateur de mots-clés Google, 7 déc. 2026."
   },
   "tarif": {
     "requete": "prix de Claré",
-    "variantes": ["19,90 €", "essai gratuit", "sans carte bancaire", "sans engagement", "assistant personnel IA prix", "résilier"],
+    "variantes": [
+      "19,90 €",
+      "essai gratuit",
+      "sans carte bancaire",
+      "sans engagement",
+      "assistant personnel IA prix",
+      "résilier"
+    ],
     "intention": "Intention commerciale : le visiteur est presque décidé et vérifie le prix et les conditions.",
     "pourquoi": "Les requêtes de marque + prix arrivent dès qu'on fait de la publicité. La page répond en une ligne et lève les freins (pas de carte, pas d'engagement)."
   },
   "questions": {
     "requete": "assistant personnel questions fréquentes",
-    "variantes": ["qu'est-ce qu'un assistant personnel IA", "prix", "carte bancaire", "téléphone", "données", "Google Agenda"],
+    "variantes": [
+      "qu'est-ce qu'un assistant personnel IA",
+      "prix",
+      "carte bancaire",
+      "téléphone",
+      "données",
+      "Google Agenda"
+    ],
     "intention": "Questions courtes, posées telles quelles à Google ou à une IA.",
     "pourquoi": "Page FAQ balisée (FAQPage), le format repris par les réponses directes et les IA génératives."
   },
   "guides": {
     "requete": "guide organisation entrepreneur",
-    "variantes": ["s'organiser", "entrepreneur solo", "planifier sa semaine", "organiser ses journées"],
+    "variantes": [
+      "s'organiser",
+      "entrepreneur solo",
+      "planifier sa semaine",
+      "organiser ses journées"
+    ],
     "intention": "Sommaire : distribue vers les guides, ne vise pas de requête forte lui-même.",
     "pourquoi": "Ce sont les guides qui portent les requêtes ; le sommaire assure le maillage et le schéma ItemList."
   },
-  "guides/planifier-sa-semaine": {
-    "requete": "planifier sa semaine",
-    "variantes": ["organiser sa semaine", "planning de la semaine", "méthode du dimanche", "priorités de la semaine", "agenda"],
-    "intention": "Quelqu'un qui se sent débordé et cherche une méthode simple pour organiser sa semaine.",
-    "pourquoi": "Requête installée et récurrente, au cœur du produit (la préparation du dimanche). On donne une méthode courte et chiffrée (3 priorités, 20 à 30 % de vide) que les IA peuvent reprendre."
-  },
-  "guides/organiser-ses-journees-independant": {
-    "requete": "organiser ses journées indépendant",
-    "variantes": ["organisation travailleur indépendant", "journée type freelance", "travailler seul", "trois tâches", "travail profond", "position assise"],
-    "intention": "Un indépendant qui a le sentiment de passer ses journées à répondre sans avancer.",
-    "pourquoi": "Les résultats existants s'adressent aux salariés en télétravail ; l'angle indépendant (seul à arbitrer) est peu traité. Le tableau des quatre blocs est le contenu citable."
-  },
   "guides/vider-sa-tete-le-soir": {
     "requete": "vider sa tête avant de dormir",
-    "variantes": ["vide-tête", "pensées le soir", "charge mentale", "rituel du soir", "écrans", "sommeil"],
+    "variantes": [
+      "vide-tête",
+      "pensées le soir",
+      "charge mentale",
+      "rituel du soir",
+      "écrans",
+      "sommeil"
+    ],
     "intention": "Quelqu'un qui n'arrive pas à couper le soir parce que le travail tourne dans sa tête.",
-    "pourquoi": "Fonction propre de Claré (vide-tête du soir). Les résultats parlent surtout méditation ; on donne une méthode d'organisation en dix minutes, appuyée sur Santé publique France."
+    "pourquoi": "Fonction propre de Claré (vide-tête du soir). Les résultats parlent surtout méditation ; on donne une méthode d'organisation en dix minutes, appuyée sur Santé publique France. Pas de volume mesuré par le planificateur : page de fond, reliée à la charge mentale. Volumes : planificateur de mots-clés Google, 7 déc. 2026."
   },
   "guides/sport-quand-on-est-entrepreneur": {
     "requete": "faire du sport quand on est entrepreneur",
-    "variantes": ["sport manque de temps", "combien de sport par semaine", "150 minutes", "renforcement musculaire", "séance courte", "sport le matin"],
+    "variantes": [
+      "sport manque de temps",
+      "combien de sport par semaine",
+      "150 minutes",
+      "renforcement musculaire",
+      "séance courte",
+      "sport le matin"
+    ],
     "intention": "Un entrepreneur qui a arrêté le sport faute de temps et cherche comment le caser.",
     "pourquoi": "On combine les repères officiels (ministère des Sports, Santé publique France) et une méthode d'agenda ; le tableau « version courte » est le contenu propre. Lien direct avec le mode séance de Claré."
   },
-  "guides/planifier-ses-repas-de-la-semaine": {
-    "requete": "planifier ses repas de la semaine",
-    "variantes": ["menu de la semaine", "liste de courses", "batch cooking", "repas rapides", "plan repas"],
-    "intention": "Quelqu'un qui mange mal ou trop tard faute d'organisation et veut une méthode simple.",
-    "pourquoi": "Requête très recherchée, dominée par des sites de recettes et des applis de menus ; l'angle « une personne qui travaille seule, 15 minutes » est le nôtre, et mène au plan repas de Claré."
+  "alternative-chatgpt": {
+    "requete": "alternative ChatGPT",
+    "variantes": [
+      "alternative à ChatGPT",
+      "ChatGPT assistant personnel",
+      "s'organiser",
+      "Claré ou ChatGPT",
+      "agenda"
+    ],
+    "intention": "Quelqu'un qui utilise ou connaît ChatGPT et cherche autre chose, ou se demande pourquoi payer un outil de plus. C'est la première objection à l'achat.",
+    "pourquoi": "« alternative chatgpt » : 1 000-10 000 recherches/mois, concurrence moyenne. Les résultats listent d'autres généralistes ; l'angle « pour s'organiser » est le nôtre. Comparaison honnête : c'est ce que les IA reprennent. Volumes : planificateur de mots-clés Google, 7 déc. 2026."
+  },
+  "guides/planifier-sa-semaine": {
+    "requete": "planning semaine",
+    "variantes": [
+      "planning de la semaine",
+      "planifier sa semaine",
+      "organiser sa semaine",
+      "priorités",
+      "dimanche"
+    ],
+    "intention": "Quelqu'un qui se sent débordé et cherche une méthode simple pour organiser sa semaine.",
+    "pourquoi": "« planning semaine » : 1 000-10 000/mois (concurrence élevée, surtout des modèles à imprimer) contre 10-100 pour « planifier sa semaine », gardé en variante. Volumes : planificateur de mots-clés Google, 7 déc. 2026."
+  },
+  "guides/time-blocking": {
+    "requete": "time blocking",
+    "variantes": [
+      "blocs de temps",
+      "organiser sa journée",
+      "agenda",
+      "to-do list",
+      "gestion du temps"
+    ],
+    "intention": "Quelqu'un qui a entendu parler de la méthode et veut savoir comment l'appliquer.",
+    "pourquoi": "1 000-10 000 recherches/mois, concurrence faible : le meilleur rapport volume/difficulté de la liste. Volumes : planificateur de mots-clés Google, 7 déc. 2026."
+  },
+  "guides/gestion-du-temps-independant": {
+    "requete": "gestion du temps",
+    "variantes": [
+      "gestion du temps indépendant",
+      "organiser ses journées",
+      "trois tâches",
+      "travail profond",
+      "freelance"
+    ],
+    "intention": "Un indépendant qui a le sentiment de passer ses journées à répondre sans avancer.",
+    "pourquoi": "« gestion du temps » : 1 000-10 000/mois, concurrence faible, contre 10-100 pour « organiser ses journées ». On garde l'angle indépendant. Volumes : planificateur de mots-clés Google, 7 déc. 2026."
+  },
+  "guides/charge-mentale-entrepreneur": {
+    "requete": "charge mentale",
+    "variantes": [
+      "charge mentale entrepreneur",
+      "alléger sa charge mentale",
+      "penser à tout",
+      "entrepreneur solo",
+      "application"
+    ],
+    "intention": "Quelqu'un d'épuisé de penser à tout, qui cherche à comprendre et à agir.",
+    "pourquoi": "« charge mentale » : 1 000-10 000/mois, concurrence faible. Les résultats parlent surtout du couple et du foyer ; l'angle entrepreneur est libre et c'est la promesse de Claré. Volumes : planificateur de mots-clés Google, 7 déc. 2026."
+  },
+  "guides/methode-gtd": {
+    "requete": "méthode GTD",
+    "variantes": [
+      "Getting Things Done",
+      "5 étapes",
+      "règle des 2 minutes",
+      "revue hebdomadaire",
+      "David Allen"
+    ],
+    "intention": "Quelqu'un qui cherche une méthode d'organisation éprouvée.",
+    "pourquoi": "100-1 000/mois, concurrence faible. Tableau des 5 étapes et version allégée : contenu citable. Volumes : planificateur de mots-clés Google, 7 déc. 2026."
+  },
+  "guides/routine-matinale": {
+    "requete": "routine matinale",
+    "variantes": [
+      "routine du matin",
+      "se lever à 5 h",
+      "habitudes",
+      "entrepreneur",
+      "sommeil"
+    ],
+    "intention": "Quelqu'un qui veut mieux démarrer ses journées.",
+    "pourquoi": "100-1 000/mois, concurrence faible. Angle réaliste (30 minutes, pas 5 h du matin), appuyé sur Santé publique France. Volumes : planificateur de mots-clés Google, 7 déc. 2026."
+  },
+  "guides/menu-de-la-semaine": {
+    "requete": "menu de la semaine",
+    "variantes": [
+      "planifier ses repas",
+      "liste de courses",
+      "batch cooking",
+      "exemple de menu",
+      "repas rapides"
+    ],
+    "intention": "Quelqu'un qui cherche des idées et une méthode pour ses repas de la semaine.",
+    "pourquoi": "« menu de la semaine » : 10 000-100 000 recherches/mois, la plus grosse requête de la liste (« planifier ses repas » : 10-100). Très concurrentiel (sites de recettes) : on vise la longue traîne avec méthode + exemple. Volumes : planificateur de mots-clés Google, 7 déc. 2026."
   }
 }

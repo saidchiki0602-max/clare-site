@@ -3,7 +3,7 @@ import { L } from '../lib/links';
 import { SIGNUP } from '../lib/app';
 import Logo from './Logo.astro';
 const here = Astro.url.pathname;
-const items: [string, string][] = [['/fonctionnalites/', 'Fonctionnalités'], ['/tarif/', 'Tarif'], ['/guides/', 'Guides'], ['/questions/', 'Questions']];
+const items: [string, string][] = [['/fonctionnalites/', 'Fonctionnalités'], ['/tarif/', 'Tarif'], ['/alternative-chatgpt/', 'Claré ou ChatGPT'], ['/guides/', 'Guides'], ['/questions/', 'Questions']];
 const cur = (p: string) => here.replace(/\.html$/, '/').startsWith(p) ? 'page' : undefined;
 ---
 <nav class="nav" aria-label="Principale"><div class="wrap">

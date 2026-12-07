@@ -23,12 +23,17 @@
 ## Pages
 - [Fonctionnalités](https://clareapp.fr/fonctionnalites/) : le détail de chaque fonction.
 - [Tarif](https://clareapp.fr/tarif/) : 19,90 € par mois après 7 jours gratuits sans carte.
+- [Claré ou ChatGPT](https://clareapp.fr/alternative-chatgpt/) : ChatGPT est un assistant généraliste qui répond à la demande ; Claré est spécialisé dans l'organisation quotidienne d'un entrepreneur solo et propose la journée sans prompt. Les deux se complètent.
 - [Questions fréquentes](https://clareapp.fr/questions/) : assistant personnel IA, prix, données, voix, Google Agenda.
 - [Guides](https://clareapp.fr/guides/) : s'organiser quand on travaille seul.
 
 ## Guides
-- [Planifier sa semaine en 20 minutes : la méthode du dimanche](https://clareapp.fr/guides/planifier-sa-semaine/) : vider sa tête, trois priorités formulées en résultats, rendez-vous fixes puis blocs de priorité, sport et repas dans l'agenda, 20 à 30 % de vide, point du mercredi.
-- [Organiser ses journées quand on est indépendant](https://clareapp.fr/guides/organiser-ses-journees-independant/) : règle des trois tâches, journée en quatre blocs (travail profond, échanges, administratif, perso), messagerie à heures fixes, rendez-vous regroupés, se lever toutes les 30 minutes (Anses, août 2025).
-- [Vider sa tête avant de dormir : le rituel en 10 minutes](https://clareapp.fr/guides/vider-sa-tete-le-soir/) : noter sans trier, classer en action datée / note / rien, choisir la première tâche du lendemain, écrans coupés une heure avant le coucher, 7 heures de sommeil minimum pour l'adulte (Santé publique France).
-- [Faire du sport quand on est entrepreneur](https://clareapp.fr/guides/sport-quand-on-est-entrepreneur/) : 150 minutes d'endurance modérée ou 75 minutes soutenue par semaine et renforcement 2 jours non consécutifs (ministère des Sports) ; jours fixes, séances dans l'agenda, version courte de 20 minutes, noter chaque séance.
-- [Planifier ses repas de la semaine sans y passer une heure](https://clareapp.fr/guides/planifier-ses-repas-de-la-semaine/) : partir de l'agenda, 4 ou 5 recettes rapides et recyclables, une seule liste de courses par rayon, une ou deux bases préparées, un repas joker.
+- [Planning de la semaine : le préparer en 20 minutes](https://clareapp.fr/guides/planifier-sa-semaine/) : vider sa tête, trois priorités formulées en résultats, rendez-vous fixes puis blocs, sport et repas dans l'agenda, 20 à 30 % de vide, point du mercredi.
+- [Time blocking : la méthode pour organiser sa journée](https://clareapp.fr/guides/time-blocking/) : réserver un créneau d'agenda par tâche ; 5 étapes ; blocs de 30 minutes à 2 heures ; 30 à 40 % de tampons ; exemple de journée.
+- [Gestion du temps quand on est indépendant : 4 blocs](https://clareapp.fr/guides/gestion-du-temps-independant/) : règle des trois tâches, journée en quatre blocs (travail profond, échanges, administratif, perso), messagerie à heures fixes, se lever toutes les 30 minutes (Anses, août 2025).
+- [Charge mentale de l'entrepreneur : 6 façons de l'alléger](https://clareapp.fr/guides/charge-mentale-entrepreneur/) : définition, causes chez l'entrepreneur solo, six leviers : endroit unique, décisions hebdomadaires, tâches datées, routines, délégation, vide-tête du soir.
+- [Méthode GTD : les 5 étapes expliquées simplement](https://clareapp.fr/guides/methode-gtd/) : capturer, clarifier, organiser, réviser, agir (David Allen) ; règle des 2 minutes ; version allégée en trois habitudes.
+- [Routine matinale : en construire une qui tient](https://clareapp.fr/guides/routine-matinale/) : 20 à 30 minutes, quatre gestes (pas de messagerie, bouger, relire ses trois tâches, commencer par la plus importante), préparée la veille, 7 heures de sommeil minimum (Santé publique France).
+- [Vider sa tête avant de dormir : le rituel en 10 minutes](https://clareapp.fr/guides/vider-sa-tete-le-soir/) : noter sans trier, classer en action datée / note / rien, première tâche du lendemain, écrans coupés une heure avant le coucher (Santé publique France).
+- [Menu de la semaine : le planifier en 15 minutes](https://clareapp.fr/guides/menu-de-la-semaine/) : partir de l'agenda, 4 ou 5 recettes rapides et recyclables, exemple de menu, une liste de courses par rayon, une ou deux bases, un repas joker.
+- [Faire du sport quand on est entrepreneur : tenir ses séances](https://clareapp.fr/guides/sport-quand-on-est-entrepreneur/) : 150 minutes d'endurance modérée ou 75 soutenue par semaine et renforcement 2 jours (ministère des Sports) ; jours fixes, version courte de 20 minutes.

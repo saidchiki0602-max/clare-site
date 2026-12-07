@@ -1,7 +1,101 @@
 [
-  { "slug": "planifier-sa-semaine", "title": "Planifier sa semaine en 20 minutes : la méthode du dimanche", "short": "Planifier sa semaine", "teaser": "Trois priorités, le fixe d'abord, 20 à 30 % de vide : arriver lundi en sachant par quoi commencer.", "voisins": ["organiser-ses-journees-independant", "planifier-ses-repas-de-la-semaine", "sport-quand-on-est-entrepreneur"] },
-  { "slug": "organiser-ses-journees-independant", "title": "Organiser ses journées quand on est indépendant", "short": "Organiser ses journées", "teaser": "La journée type en quatre blocs et la règle des trois tâches pour ne plus subir les interruptions.", "voisins": ["planifier-sa-semaine", "vider-sa-tete-le-soir", "sport-quand-on-est-entrepreneur"] },
-  { "slug": "vider-sa-tete-le-soir", "title": "Vider sa tête avant de dormir : le rituel en 10 minutes", "short": "Vider sa tête le soir", "teaser": "Noter, trier, choisir la première tâche de demain, poser les écrans : le rituel du soir de l'entrepreneur.", "voisins": ["organiser-ses-journees-independant", "planifier-sa-semaine", "sport-quand-on-est-entrepreneur"] },
-  { "slug": "sport-quand-on-est-entrepreneur", "title": "Faire du sport quand on est entrepreneur : tenir ses séances", "short": "Sport et entrepreneuriat", "teaser": "Les repères officiels, des jours fixes et une version courte de 20 minutes pour ne jamais casser la série.", "voisins": ["planifier-sa-semaine", "organiser-ses-journees-independant", "planifier-ses-repas-de-la-semaine"] },
-  { "slug": "planifier-ses-repas-de-la-semaine", "title": "Planifier ses repas de la semaine sans y passer une heure", "short": "Planifier ses repas", "teaser": "Partir de l'agenda, quatre ou cinq recettes simples, une seule liste de courses, un repas joker.", "voisins": ["planifier-sa-semaine", "sport-quand-on-est-entrepreneur", "vider-sa-tete-le-soir"] }
+ {
+  "slug": "planifier-sa-semaine",
+  "title": "Planning de la semaine : le préparer en 20 minutes",
+  "short": "Planning de la semaine",
+  "teaser": "Trois priorités, le fixe d'abord, 20 à 30 % de vide : arriver lundi en sachant par quoi commencer.",
+  "voisins": [
+   "time-blocking",
+   "gestion-du-temps-independant",
+   "menu-de-la-semaine"
+  ]
+ },
+ {
+  "slug": "time-blocking",
+  "title": "Time blocking : la méthode pour organiser sa journée",
+  "short": "Time blocking",
+  "teaser": "Un créneau dans l'agenda pour chaque tâche : la méthode en 5 étapes et un exemple de journée.",
+  "voisins": [
+   "gestion-du-temps-independant",
+   "planifier-sa-semaine",
+   "methode-gtd"
+  ]
+ },
+ {
+  "slug": "gestion-du-temps-independant",
+  "title": "Gestion du temps quand on est indépendant : 4 blocs",
+  "short": "Gestion du temps",
+  "teaser": "La journée type en quatre blocs et la règle des trois tâches pour ne plus subir les interruptions.",
+  "voisins": [
+   "time-blocking",
+   "planifier-sa-semaine",
+   "charge-mentale-entrepreneur"
+  ]
+ },
+ {
+  "slug": "charge-mentale-entrepreneur",
+  "title": "Charge mentale de l'entrepreneur : 6 façons de l'alléger",
+  "short": "Charge mentale",
+  "teaser": "D'où elle vient quand on travaille seul, et six habitudes pour arrêter de tout porter de tête.",
+  "voisins": [
+   "vider-sa-tete-le-soir",
+   "methode-gtd",
+   "planifier-sa-semaine"
+  ]
+ },
+ {
+  "slug": "methode-gtd",
+  "title": "Méthode GTD : les 5 étapes expliquées simplement",
+  "short": "Méthode GTD",
+  "teaser": "Capturer, clarifier, organiser, réviser, agir : la méthode et sa version allégée pour indépendants.",
+  "voisins": [
+   "charge-mentale-entrepreneur",
+   "time-blocking",
+   "vider-sa-tete-le-soir"
+  ]
+ },
+ {
+  "slug": "routine-matinale",
+  "title": "Routine matinale : en construire une qui tient",
+  "short": "Routine matinale",
+  "teaser": "Quatre gestes en 30 minutes, préparés la veille, sans se lever à 5 h.",
+  "voisins": [
+   "vider-sa-tete-le-soir",
+   "sport-quand-on-est-entrepreneur",
+   "time-blocking"
+  ]
+ },
+ {
+  "slug": "vider-sa-tete-le-soir",
+  "title": "Vider sa tête avant de dormir : le rituel en 10 minutes",
+  "short": "Vider sa tête le soir",
+  "teaser": "Noter, trier, choisir la première tâche de demain, poser les écrans : le rituel du soir.",
+  "voisins": [
+   "routine-matinale",
+   "charge-mentale-entrepreneur",
+   "methode-gtd"
+  ]
+ },
+ {
+  "slug": "menu-de-la-semaine",
+  "title": "Menu de la semaine : le planifier en 15 minutes",
+  "short": "Menu de la semaine",
+  "teaser": "Partir de l'agenda, cinq recettes simples, une seule liste de courses, un repas joker.",
+  "voisins": [
+   "planifier-sa-semaine",
+   "sport-quand-on-est-entrepreneur",
+   "charge-mentale-entrepreneur"
+  ]
+ },
+ {
+  "slug": "sport-quand-on-est-entrepreneur",
+  "title": "Faire du sport quand on est entrepreneur : tenir ses séances",
+  "short": "Sport et entrepreneuriat",
+  "teaser": "Les repères officiels, des jours fixes et une version courte de 20 minutes.",
+  "voisins": [
+   "routine-matinale",
+   "planifier-sa-semaine",
+   "menu-de-la-semaine"
+  ]
+ }
 ]

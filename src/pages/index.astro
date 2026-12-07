@@ -16,19 +16,11 @@ const app = { "@context": "https://schema.org", "@type": "SoftwareApplication", 
   <div>
     <div class="lbl">Pour ceux qui travaillent seuls</div>
     <h1 style="margin-top:14px">Vous portez tout seul. <em>Claré</em> porte la liste.<span style="display:block;font-family:var(--body);font-size:max(16px,.36em);font-weight:600;letter-spacing:0;color:rgba(255,255,255,.88);margin-top:16px;line-height:1.4">L'assistant personnel IA des entrepreneurs solo, pour le pro comme pour le perso.</span></h1>
-    <p>Chaque matin, il vous propose les quelques actions qui comptent aujourd'hui — rendez-vous, tâches, repas, sport — et il se souvient de tout le reste à votre place.</p>
+    <p>Chaque matin, Claré vous donne le briefing du jour et les quelques actions qui comptent — rendez-vous, tâches, repas, sport — et il se souvient de tout le reste à votre place.</p>
     <div class="cta"><a class="btn g" href={SIGNUP}>Essayer gratuitement 7 jours</a><a class="btn gh" href={L('/fonctionnalites/', here)}>Voir ce qu'il fait</a></div>
     <div class="fine"><b>Sans carte bancaire</b> · puis 19,90 € / mois, sans engagement · sur téléphone et ordinateur</div>
   </div>
-  <div class="ph" aria-hidden="true">
-    <div class="top"><b>Bonjour Camille</b><span>mardi · 7 h 42</span></div>
-    <div class="intro">Pas besoin de tout explorer : voilà le chemin le plus court.</div>
-    <div class="ac nv"><div class="ic">◎</div><div><b>Rendez-vous client à 10 h</b><small>Café de la Gare. Rien d'autre avant midi.</small></div><span class="go">Voir</span></div>
-    <div class="ac"><div class="ic">✓</div><div><b>Relancer la proposition envoyée jeudi</b><small>Tâche du jour · 5 minutes.</small></div><span class="go">Faire</span></div>
-    <div class="ac"><div class="ic">🍽</div><div><b>Midi : bowl poulet, riz, crudités</b><small>15 minutes. C'est dans ton plan de la semaine.</small></div><span class="go">Recette</span></div>
-    <div class="ac"><div class="ic">💪</div><div><b>Séance haut du corps · 40 min</b><small>Tu avais prévu mardi, jeudi, samedi.</small></div><span class="go">Lancer</span></div>
-    <div class="mic"><i>●</i>« Note : rappeler l'expert-comptable vendredi… »</div>
-  </div>
+  <div class="phone"><img src="/ecrans/accueil.webp" width="374" height="626" alt="Écran d'accueil de Claré : séances de sport, niveau d'énergie, dépenses du mois et briefing du jour" fetchpriority="high"></div>
 </div></header>
 
 <div class="band"><div class="wrap">
@@ -77,6 +69,29 @@ const app = { "@context": "https://schema.org", "@type": "SoftwareApplication", 
   <p style="margin-top:26px"><a class="btn s" href={L('/fonctionnalites/', here)}>Toutes les fonctionnalités</a></p>
 </div></section>
 
+<section class="dark" id="ecrans" style="padding-bottom:0;overflow:hidden"><div class="wrap">
+  <div class="lbl">L'appli, en vrai</div>
+  <h2 style="margin-top:12px">Ce que vous verrez en l'ouvrant.</h2>
+  <p class="sub" style="margin-top:14px">Des captures de l'application, pas des dessins.</p>
+  <div class="shots">
+    <figure><img src="/ecrans/semaine.webp" width="374" height="626" loading="lazy" alt="Préparation de la semaine dans Claré : semaine prête et trois priorités"><figcaption><b>Le dimanche</b>La semaine prête, avec vos trois priorités.</figcaption></figure>
+    <figure><img src="/ecrans/repas.webp" width="374" height="626" loading="lazy" alt="Plan repas de la semaine dans Claré, jour par jour"><figcaption><b>À table</b>Le plan repas de la semaine, jour par jour.</figcaption></figure>
+    <figure><img src="/ecrans/journal.webp" width="374" height="626" loading="lazy" alt="Journal quotidien de Claré : revenus, dépenses, énergie physique et humeur"><figcaption><b>Le soir</b>Énergie, humeur, dépenses : le point en 30 secondes.</figcaption></figure>
+  </div>
+</div></section>
+
+<section id="chatgpt"><div class="wrap split">
+  <div>
+    <div class="lbl">« J'ai déjà ChatGPT »</div>
+    <h2 style="margin-top:12px">ChatGPT répond quand vous demandez. Claré propose sans qu'on lui demande.</h2>
+  </div>
+  <div>
+    <p class="sub">Un assistant généraliste est parfait pour écrire, chercher, résumer. Mais chaque matin, c'est à vous de lui réexpliquer votre semaine et de lui demander un plan.</p>
+    <p class="sub" style="margin-top:14px">Claré fait une seule chose : tenir votre quotidien. Votre agenda, vos repas, vos séances et vos priorités y sont déjà rangés. Vous ouvrez l'appli, votre journée est là. Beaucoup utilisent les deux : l'un pour produire, l'autre pour s'organiser.</p>
+    <p style="margin-top:18px"><a href={L('/alternative-chatgpt/', here)} style="color:var(--navy3);font-weight:700">Claré ou ChatGPT : la comparaison honnête →</a></p>
+  </div>
+</div></section>
+
 <section style="background:var(--bg1);border-block:1px solid var(--line)"><div class="wrap split">
   <div>
     <div class="lbl">Il vous connaît</div>
@@ -110,7 +125,8 @@ const app = { "@context": "https://schema.org", "@type": "SoftwareApplication", 
 <section style="padding-top:0"><div class="wrap">
   <div class="lbl">Guides</div>
   <h2 style="margin-top:12px">S'organiser quand on travaille seul</h2>
-  <div class="gl" style="margin-top:28px">{guides.map((g) => <a href={L(`/guides/${g.slug}/`, here)}><b>{g.title}</b><span>{g.teaser}</span></a>)}</div>
+  <div class="gl" style="margin-top:28px">{guides.slice(0, 6).map((g) => <a href={L(`/guides/${g.slug}/`, here)}><b>{g.title}</b><span>{g.teaser}</span></a>)}</div>
+  <p style="margin-top:22px"><a class="btn s" href={L('/guides/', here)}>Tous les guides</a></p>
 </div></section>
 
 <Faq items={d.faq as [string, string][]} title="Claré en quatre questions" />
