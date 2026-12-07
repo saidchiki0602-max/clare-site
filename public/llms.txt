@@ -10,7 +10,7 @@
 ## Fonctionnalités
 - Accueil du jour : actions proposées chaque matin, indicateurs (énergie, séances, dépenses du mois).
 - Discussion avec Claré : conseils, ajustements, idées ; suggestions présentées avant d'être appliquées.
-- Agenda et tâches reliés à Google Agenda, conflits signalés, lieux habituels pour regrouper les rendez-vous proches.
+- Agenda et tâches reliés à Google Agenda, conflits signalés, lieux habituels suggérés à la planification.
 - Mode focus : une session sur une tâche, notes d'avancement.
 - Préparation de la semaine le dimanche : brief généré, tâches ajoutées à l'agenda à l'acceptation, réorganisation en cas d'imprévu.
 - Repas : plan de la semaine selon régime, budget et temps ; liste de courses ; recette avec ce qu'il reste dans le frigo.
@@ -19,6 +19,15 @@
 - Idées classées automatiquement par projet ; bilan de la semaine rédigé par Claré.
 - Données exportables et compte supprimable en libre-service. Pas de vente de données, pas de publicité ciblée.
 - Claré ne donne pas d'avis médical : plans de repas et de sport sont des propositions d'organisation.
+
+## Ce qui relie les modules
+- Repas adaptés à l'agenda : repas rapides les jours à 3 rendez-vous ou plus, cible calorique relevée les jours de sport.
+- Vide-tête : une seule dictée est répartie en idées, rendez-vous et dépenses, proposés à validation.
+- Semaine acceptée : ses tâches arrivent dans l'agenda ; un imprévu signalé dans la discussion déclenche une proposition de réorganisation.
+- Journal : trois jours d'énergie basse déclenchent une suggestion de journée allégée.
+- Finances : en cas de retard sur l'objectif mensuel, l'accueil propose des actions de rattrapage.
+- Liste de courses calculée depuis le plan repas ; prochaine séance proposée d'après l'historique réel.
+- Toute proposition de l'IA est validée par l'utilisateur avant d'être appliquée.
 
 ## Pages
 - [Fonctionnalités](https://clareapp.fr/fonctionnalites/) : le détail de chaque fonction.

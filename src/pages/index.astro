@@ -46,7 +46,7 @@ const app = { "@context": "https://schema.org", "@type": "SoftwareApplication", 
   <h2 style="margin-top:12px">Ce que tu délègues à Claré, du matin au dimanche soir.</h2>
   <div class="day">
     <div class="st"><div class="hr">Le matin</div><h3 style="color:#fff">Ta journée, déjà triée</h3><p style="color:rgba(255,255,255,.74)">L'accueil te montre les quelques actions du jour, pas une liste de quarante tâches. Rendez-vous, relances, séance de sport, repas : chaque carte mène directement à ce qu'il faut faire.</p></div>
-    <div class="st"><div class="hr">En journée</div><h3 style="color:#fff">Concentré sur une chose à la fois</h3><p style="color:rgba(255,255,255,.74)">Le mode focus lance une session sur une tâche et garde tes notes d'avancement. L'agenda se synchronise avec Google Agenda, et Claré regroupe les rendez-vous proches pour t'éviter les allers-retours.</p></div>
+    <div class="st"><div class="hr">En journée</div><h3 style="color:#fff">Concentré sur une chose à la fois</h3><p style="color:rgba(255,255,255,.74)">Le mode focus lance une session sur une tâche et garde tes notes d'avancement. L'agenda se synchronise avec Google Agenda, avec les conflits entre rendez-vous signalés.</p></div>
     <div class="st"><div class="hr">À midi</div><h3 style="color:#fff">Manger correctement sans y penser</h3><p style="color:rgba(255,255,255,.74)">Un plan repas pour la semaine, selon ton régime, ton budget et le temps que tu as. Ou dis ce qu'il reste dans le frigo : Claré propose une recette.</p></div>
     <div class="st"><div class="hr">Le soir</div><h3 style="color:#fff">Vider sa tête avant de dormir</h3><p style="color:rgba(255,255,255,.74)">Le vide-tête du soir : tu dictes ce qui tourne en boucle, Claré le transforme en tâches et en notes. Tu notes ton énergie, ton humeur, tes dépenses du jour en quelques secondes.</p></div>
     <div class="st"><div class="hr">Le dimanche</div><h3 style="color:#fff">La semaine prête en trois minutes</h3><p style="color:rgba(255,255,255,.74)">Tu donnes tes priorités et tes contraintes. Claré prépare le brief de ta semaine ; tu l'acceptes, et ses tâches arrivent dans ton agenda.</p></div>
@@ -67,6 +67,21 @@ const app = { "@context": "https://schema.org", "@type": "SoftwareApplication", 
     <div class="c"><div class="ic">📊</div><h3>Bilan de semaine</h3><p>Tes actions face à tes objectifs, sans culpabiliser.</p></div>
   </div>
   <p style="margin-top:26px"><a class="btn s" href={L('/fonctionnalites/', here)}>Toutes les fonctionnalités</a></p>
+</div></section>
+
+<section id="tout-en-un" style="background:var(--bg1);border-block:1px solid var(--line)"><div class="wrap">
+  <div class="lbl">Une appli au lieu de cinq</div>
+  <h2 style="margin-top:12px;max-width:24ch">Un agenda, une appli de repas, une de sport, des notes… et toi au milieu pour faire le lien.</h2>
+  <p class="sub" style="margin-top:14px">Dans Claré, tout est au même endroit, et surtout tout se parle. C'est ce qu'aucune appli séparée ne peut faire.</p>
+  <div class="g3">
+    <div class="c"><div class="ic">📅</div><h3>Ton agenda règle tes repas</h3><p>Journée à trois rendez-vous ou plus : Claré prévoit des repas rapides ce jour-là. Jour de sport : la cible calorique monte.</p></div>
+    <div class="c"><div class="ic">🎙️</div><h3>Une dictée, tout est rangé</h3><p>Tu vides ta tête en une fois. Claré en tire les idées, les rendez-vous et les dépenses, et te les propose chacun à sa place.</p></div>
+    <div class="c"><div class="ic">🗓️</div><h3>Ta semaine alimente ton agenda</h3><p>Tu acceptes le brief du dimanche : ses tâches arrivent dans l'agenda. Un imprévu ? Tu le dis, Claré propose de tout recaler.</p></div>
+    <div class="c"><div class="ic">⚡</div><h3>Ton énergie compte</h3><p>Trois jours d'affilée à plat dans ton journal : Claré te propose d'alléger une journée.</p></div>
+    <div class="c"><div class="ic">💶</div><h3>Ton chiffre guide tes actions</h3><p>En retard sur ton objectif du mois : l'accueil te propose des actions pour rattraper le rythme.</p></div>
+    <div class="c"><div class="ic">🛒</div><h3>Ton plan fait tes courses</h3><p>La liste de courses sort du plan repas, pour le nombre de personnes à table. La prochaine séance, elle, part de tes séances passées.</p></div>
+  </div>
+  <p class="sub" style="margin-top:22px;font-size:15px">Claré propose, tu valides : rien n'est modifié sans ton accord.</p>
 </div></section>
 
 <section class="dark" id="ecrans" style="padding-bottom:0;overflow:hidden"><div class="wrap">
@@ -101,7 +116,7 @@ const app = { "@context": "https://schema.org", "@type": "SoftwareApplication", 
   <ol class="steps">
     <li><b>Ta situation</b><span>Ton activité, ta façon de travailler, ce qui te pèse le plus au quotidien.</span></li>
     <li><b>Tes objectifs</b><span>Sport, alimentation, régime, jours d'entraînement, temps pour cuisiner, budget courses.</span></li>
-    <li><b>Tes lieux, quand tu veux</b><span>Domicile, bureau, lieux habituels : Claré regroupe tes rendez-vous proches.</span></li>
+    <li><b>Tes lieux, quand tu veux</b><span>Domicile, bureau, lieux habituels : Claré te les suggère quand tu planifies un rendez-vous.</span></li>
     <li><b>Ta première journée</b><span>L'accueil te propose déjà tes premières actions.</span></li>
   </ol>
 </div></section>
