@@ -11,6 +11,7 @@ for (const f of walk()) {
     return `href="${up}${clean ? clean + '.html' : 'index.html'}${hash}"`;
   });
   h = h.replace(/src="\/ecrans\//g, `src="${up}ecrans/`);
+  h = h.replace(/(src|poster)="\/video\//g, `$1="${up}video/`);
   h = h.replace(/url\(\/assets\//g, `url(${up}assets/`).replace(/(src|href)="\/assets\//g, `$1="${up}assets/`);
   fs.writeFileSync(path.join(dir, f), h);
 }

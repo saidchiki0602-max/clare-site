@@ -190,3 +190,6 @@ footer a{color:var(--ink2);text-decoration:none}footer a:hover{color:var(--navy)
 .shots figcaption{padding:14px 8px 18px;font-size:14px;color:rgba(255,255,255,.7);text-align:center}
 .shots figcaption b{display:block;color:var(--gold);font-size:12px;letter-spacing:.12em;text-transform:uppercase;margin-bottom:3px}
 @media(max-width:720px){.shots{grid-template-columns:repeat(3,72%);overflow-x:auto;scroll-snap-type:x mandatory;margin-inline:calc(-1*clamp(18px,4vw,40px));padding-inline:clamp(18px,4vw,40px);-webkit-overflow-scrolling:touch}.shots figure{scroll-snap-align:center}}
+
+.vid{max-width:560px;margin:32px auto 0;border-radius:28px;overflow:hidden;box-shadow:var(--sh2);background:var(--navy)}
+.vid video{display:block;width:100%;height:auto}
