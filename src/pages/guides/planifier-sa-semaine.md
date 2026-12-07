@@ -9,7 +9,7 @@ tldr: "Pour planifier sa semaine : <strong>1)</strong> videz votre tête sur une
 minutes: 6
 updated: "2026-12-07"
 published: "2026-12-07"
-cta: ["Claré prépare votre semaine avec vous", "Le dimanche, vous donnez vos priorités et vos contraintes : Claré prépare le brief de la semaine et place les tâches dans votre agenda. 7 jours d'essai, sans carte."]
+cta: ["Claré prépare votre semaine avec vous", "Le dimanche, vous donnez vos priorités et vos contraintes : Claré prépare le brief de la semaine et place les tâches dans votre agenda. 14 jours d'essai, sans carte."]
 faq:
   - ["Combien de temps faut-il pour faire son planning de la semaine ?", "Vingt minutes suffisent une fois la méthode rodée : cinq pour vider sa tête, cinq pour choisir trois priorités, dix pour les placer dans l'agenda avec les rendez-vous, le sport et les repas."]
   - ["Quel jour planifier sa semaine ?", "Le dimanche soir ou le vendredi en fin de journée. Le vendredi, tout est encore frais ; le dimanche, on démarre lundi l'esprit clair. Le bon jour est celui que vous tiendrez chaque semaine."]

@@ -13,7 +13,7 @@ sources:
   - ["Ministère des Sports — Bienfaits et recommandations pour les adultes", "https://www.sports.gouv.fr/adultes-475"]
   - ["Gouvernement — Bouge 30 minutes chaque jour", "https://www.info.gouv.fr/grand-dossier/bouge-30-minutes"]
   - ["Santé publique France — Résultats des Baromètres : activité physique et sédentarité", "https://www.santepubliquefrance.fr/index.php/nutrition-et-activite-physique/activite-physique-sedentarite-et-alimentation-resultats-des-barometres-de-sante-publique-france"]
-cta: ["Vos séances, au bon moment", "Claré place vos séances aux jours choisis, vous les rappelle sur l'accueil et enregistre vos sets à la voix pendant la séance. 7 jours d'essai, sans carte."]
+cta: ["Vos séances, au bon moment", "Claré place vos séances aux jours choisis, vous les rappelle sur l'accueil et enregistre vos sets à la voix pendant la séance. 14 jours d'essai, sans carte."]
 faq:
   - ["Combien de sport faut-il faire par semaine ?", "Le ministère des Sports recommande aux adultes de 18 à 64 ans au moins 150 minutes par semaine d'activité d'endurance modérée, ou 75 minutes d'intensité soutenue, plus du renforcement musculaire au moins deux jours par semaine, non consécutifs."]
   - ["Comment trouver le temps de faire du sport quand on travaille beaucoup ?", "En le traitant comme un rendez-vous client : des jours fixes, une heure fixe, dans l'agenda. Prévoyez aussi une version courte de 20 minutes pour les jours où la séance complète ne tient pas."]

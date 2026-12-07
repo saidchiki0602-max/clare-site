@@ -9,7 +9,7 @@ tldr: "Pour faire son menu de la semaine : <strong>1)</strong> regardez l'agenda
 minutes: 5
 updated: "2026-12-07"
 published: "2026-12-07"
-cta: ["Le plan repas fait pour vous", "Claré prépare votre plan repas de la semaine selon votre régime, votre budget et le temps que vous avez, et propose une recette avec ce qu'il reste dans le frigo. 7 jours d'essai, sans carte."]
+cta: ["Le plan repas fait pour vous", "Claré prépare votre plan repas de la semaine selon votre régime, votre budget et le temps que vous avez, et propose une recette avec ce qu'il reste dans le frigo. 14 jours d'essai, sans carte."]
 faq:
   - ["Comment faire un menu de la semaine rapidement ?", "Partez de l'agenda pour savoir quels repas sont à prévoir, choisissez quatre ou cinq recettes simples qui se recyclent, faites une seule liste de courses, et préparez une ou deux bases à l'avance. Avec l'habitude, cela prend une quinzaine de minutes."]
   - ["Combien de recettes prévoir dans un menu de la semaine ?", "Quatre ou cinq suffisent pour une personne : on cuisine un peu plus pour avoir des restes le lendemain, et on garde un repas joker très simple pour le jour où rien ne se passe comme prévu."]

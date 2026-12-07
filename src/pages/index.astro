@@ -8,7 +8,7 @@ import { SIGNUP } from '../lib/app';
 import d from '../data/pages/index.json';
 import guides from '../data/guides.json';
 const here = Astro.url.pathname;
-const app = { "@context": "https://schema.org", "@type": "SoftwareApplication", name: "Claré", applicationCategory: "LifestyleApplication", operatingSystem: "Web, iOS, Android (navigateur)", url: "https://clareapp.fr/", inLanguage: "fr-FR", description: d.app, offers: [ { "@type": "Offer", price: "19.90", priceCurrency: "EUR", name: "Abonnement Claré mensuel, sans engagement, après 7 jours d'essai gratuit" } ], publisher: { "@type": "Organization", name: "Kaërt Groupe", url: "https://kaertgroupe.com" } };
+const app = { "@context": "https://schema.org", "@type": "SoftwareApplication", name: "Claré", applicationCategory: "LifestyleApplication", operatingSystem: "Web, iOS, Android (navigateur)", url: "https://clareapp.fr/", inLanguage: "fr-FR", description: d.app, offers: [ { "@type": "Offer", price: "19.90", priceCurrency: "EUR", name: "Abonnement Claré mensuel, sans engagement, après 14 jours d'essai gratuit" } ], publisher: { "@type": "Organization", name: "Kaërt Groupe", url: "https://kaertgroupe.com" } };
 ---
 <Base title={d.title} description={d.description} path="/">
 <script type="application/ld+json" slot="head" set:html={JSON.stringify(app)} />
@@ -17,7 +17,7 @@ const app = { "@context": "https://schema.org", "@type": "SoftwareApplication", 
     <div class="lbl">Pour ceux qui travaillent seuls</div>
     <h1 style="margin-top:14px">T'as monté ta boîte pour être libre. <em>Pas pour être ton propre assistant.</em><span style="display:block;font-family:var(--body);font-size:max(16px,.36em);font-weight:600;letter-spacing:0;color:rgba(255,255,255,.88);margin-top:16px;line-height:1.4">Claré, l'assistant personnel IA des entrepreneurs solo. Tu délègues, il s'en occupe.</span></h1>
     <p>Planning, repas, sport, idées, relances : tout ce que tu portes de tête, tu le dictes à Claré. Chaque matin, il te donne ton briefing et les quelques actions qui comptent.</p>
-    <div class="cta"><a class="btn g" href={SIGNUP}>Essayer gratuitement 7 jours</a><a class="btn gh" href={L('/fonctionnalites/', here)}>Voir ce qu'il fait</a></div>
+    <div class="cta"><a class="btn g" href={SIGNUP}>Essayer gratuitement 14 jours</a><a class="btn gh" href={L('/fonctionnalites/', here)}>Voir ce qu'il fait</a></div>
     <div class="fine"><b>Sans carte bancaire</b> · puis 19,90 € / mois, sans engagement · sur téléphone et ordinateur</div>
   </div>
   <div class="phone"><img src="/ecrans/accueil.webp" width="374" height="626" alt="Écran d'accueil de Claré : séances de sport, niveau d'énergie, dépenses du mois et briefing du jour" fetchpriority="high"></div>
@@ -27,7 +27,7 @@ const app = { "@context": "https://schema.org", "@type": "SoftwareApplication", 
   <span><b>3 min</b> le dimanche : ta semaine est prête</span>
   <span><b>30 s</b> de dictée : c'est noté, rangé, daté</span>
   <span><b>1 écran</b> le matin : ce qui compte aujourd'hui</span>
-  <span><b>7 jours</b> d'essai, sans carte</span>
+  <span><b>14 jours</b> d'essai, sans carte</span>
 </div></div>
 
 <section id="video" style="padding-bottom:0"><div class="wrap" style="text-align:center">
@@ -138,7 +138,7 @@ const app = { "@context": "https://schema.org", "@type": "SoftwareApplication", 
   <div class="price">
     <div class="lbl">Claré</div>
     <div class="amt">19,90 € <small>/ mois</small></div>
-    <ul><li>7 jours d'essai gratuit, sans carte bancaire</li><li>Toutes les fonctionnalités, sans palier</li><li>Sans engagement, résiliable en un clic</li><li>Export et suppression de tes données dans les réglages</li></ul>
+    <ul><li>14 jours d'essai gratuit, sans carte bancaire</li><li>Toutes les fonctionnalités, sans palier</li><li>Sans engagement, résiliable en un clic</li><li>Export et suppression de tes données dans les réglages</li></ul>
     <a class="btn p" href={SIGNUP}>Commencer l'essai gratuit</a>
     <div class="fine">Paiement sécurisé par Stripe, uniquement si tu décides de continuer.</div>
   </div>

@@ -6,21 +6,21 @@ import { L } from '../lib/links';
 import { SIGNUP } from '../lib/app';
 import d from '../data/pages/tarif.json';
 const here = Astro.url.pathname;
-const offer = { "@context": "https://schema.org", "@type": "Product", name: "Claré — abonnement mensuel", description: "Assistant personnel IA pour entrepreneurs solo. 7 jours d'essai gratuit sans carte bancaire, puis abonnement mensuel sans engagement.", brand: { "@type": "Brand", name: "Claré" }, offers: { "@type": "Offer", price: "19.90", priceCurrency: "EUR", url: "https://clareapp.fr/tarif/", availability: "https://schema.org/InStock" } };
+const offer = { "@context": "https://schema.org", "@type": "Product", name: "Claré — abonnement mensuel", description: "Assistant personnel IA pour entrepreneurs solo. 14 jours d'essai gratuit sans carte bancaire, puis abonnement mensuel sans engagement.", brand: { "@type": "Brand", name: "Claré" }, offers: { "@type": "Offer", price: "19.90", priceCurrency: "EUR", url: "https://clareapp.fr/tarif/", availability: "https://schema.org/InStock" } };
 ---
 <Base title={d.title} description={d.description} path="/tarif/">
   <script type="application/ld+json" slot="head" set:html={JSON.stringify(offer)} />
   <header class="ghero"><div class="wrap">
     <div class="lbl">Tarif</div>
-    <h1>Le prix de Claré : 19,90 € par mois, après 7 jours gratuits</h1>
-    <p class="lead">Un seul abonnement, toutes les fonctionnalités, sans engagement. L'essai de 7 jours ne demande aucune carte bancaire : tu décides à la fin, en connaissance de cause.</p>
+    <h1>Le prix de Claré : 19,90 € par mois, après 14 jours gratuits</h1>
+    <p class="lead">Un seul abonnement, toutes les fonctionnalités, sans engagement. L'essai de 14 jours ne demande aucune carte bancaire : tu décides à la fin, en connaissance de cause.</p>
   </div></header>
   <section><div class="wrap split">
     <div class="price">
       <div class="lbl">Claré · mensuel</div>
       <div class="amt">19,90 € <small>/ mois</small></div>
       <ul>
-        <li>7 jours d'essai gratuit, sans carte bancaire</li>
+        <li>14 jours d'essai gratuit, sans carte bancaire</li>
         <li>Accueil du jour et discussion avec Claré</li>
         <li>Agenda relié à Google Agenda, tâches, focus, lieux</li>
         <li>Préparation de la semaine et bilan hebdomadaire</li>
@@ -40,7 +40,7 @@ const offer = { "@context": "https://schema.org", "@type": "Product", name: "Cla
       <ol class="steps" style="margin-top:16px">
         <li><b>Tu crées ton compte</b><span>Une adresse e-mail et un mot de passe. Pas de carte.</span></li>
         <li><b>Tu fais connaissance</b><span>Quelques questions sur ton activité et tes objectifs.</span></li>
-        <li><b>Tu utilises tout pendant 7 jours</b><span>Aucune fonctionnalité bridée.</span></li>
+        <li><b>Tu utilises tout pendant 14 jours</b><span>Aucune fonctionnalité bridée.</span></li>
         <li><b>Tu décides</b><span>Tu t'abonnes pour continuer, ou tu arrêtes là, sans rien payer.</span></li>
       </ol>
       <p style="margin-top:18px"><a href={L('/fonctionnalites/', here)} style="color:var(--navy3);font-weight:700">Voir le détail des fonctionnalités →</a></p>

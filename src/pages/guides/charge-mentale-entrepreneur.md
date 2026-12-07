@@ -9,7 +9,7 @@ tldr: "La <strong>charge mentale</strong> est le poids de tout ce qu'il faut pen
 minutes: 6
 updated: "2026-12-07"
 published: "2026-12-07"
-cta: ["Une liste que vous ne portez plus", "Vous dictez, Claré range, date et vous ressort la bonne chose au bon moment : pro et perso au même endroit. 7 jours d'essai, sans carte."]
+cta: ["Une liste que vous ne portez plus", "Vous dictez, Claré range, date et vous ressort la bonne chose au bon moment : pro et perso au même endroit. 14 jours d'essai, sans carte."]
 faq:
   - ["Qu'est-ce que la charge mentale ?", "C'est le travail invisible qui consiste à penser à tout : anticiper, organiser, se souvenir. Elle pèse même quand on ne fait rien, parce que la liste continue de tourner en arrière-plan."]
   - ["Pourquoi la charge mentale est-elle plus forte chez l'entrepreneur solo ?", "Parce qu'il cumule tous les rôles, commercial, production, administratif, comptabilité, sans personne pour arbitrer ou rappeler, et que la vie personnelle s'ajoute à la même tête."]

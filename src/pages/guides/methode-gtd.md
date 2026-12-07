@@ -9,7 +9,7 @@ tldr: "La <strong>méthode GTD</strong>, conçue par David Allen, tient en cinq 
 minutes: 6
 updated: "2026-12-07"
 published: "2026-12-07"
-cta: ["La capture et la revue, sans la mécanique", "Claré capte ce que vous dictez, le classe, et prépare la revue de la semaine avec vous. 7 jours d'essai, sans carte."]
+cta: ["La capture et la revue, sans la mécanique", "Claré capte ce que vous dictez, le classe, et prépare la revue de la semaine avec vous. 14 jours d'essai, sans carte."]
 faq:
   - ["Que veut dire GTD ?", "GTD signifie Getting Things Done, que l'on peut traduire par « faire avancer les choses ». C'est une méthode d'organisation personnelle créée par le consultant américain David Allen."]
   - ["Quelles sont les 5 étapes de la méthode GTD ?", "Capturer (tout noter), clarifier (décider ce que chaque élément demande), organiser (ranger par catégorie), réviser (faire le point chaque semaine) et agir (choisir quoi faire maintenant)."]

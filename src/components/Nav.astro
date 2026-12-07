@@ -9,12 +9,12 @@ const cur = (p: string) => here.replace(/\.html$/, '/').startsWith(p) ? 'page' :
 <nav class="nav" aria-label="Principale"><div class="wrap">
   <a class="logo" href={L('/', here)} aria-label="Claré — accueil"><Logo /><span>Claré</span></a>
   <ul>{items.map(([p, t]) => <li><a href={L(p, here)} aria-current={cur(p)}>{t}</a></li>)}</ul>
-  <a class="btn p" href={SIGNUP} style="padding:11px 18px;font-size:14.5px">Essai gratuit 7 jours</a>
+  <a class="btn p" href={SIGNUP} style="padding:11px 18px;font-size:14.5px">Essai gratuit 14 jours</a>
   <button class="burger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="mob"><span></span><span></span><span></span></button>
 </div>
 <div class="mob" id="mob" hidden>
   {items.map(([p, t]) => <a href={L(p, here)}>{t}</a>)}
-  <a class="btn p" href={SIGNUP}>Essayer Claré 7 jours, sans carte</a>
+  <a class="btn p" href={SIGNUP}>Essayer Claré 14 jours, sans carte</a>
 </div></nav>
 <script>
   const b = document.querySelector('.burger') as HTMLButtonElement | null; const m = document.getElementById('mob');

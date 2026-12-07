@@ -11,7 +11,7 @@ updated: "2026-12-07"
 published: "2026-12-07"
 sources:
   - ["Santé publique France — Sommeil : les enjeux de santé (écrans, horaires réguliers, 7 heures pour l'adulte)", "https://www.santepubliquefrance.fr/index.php/sommeil/les-enjeux-de-sante"]
-cta: ["Le vide-tête du soir, à la voix", "Dans Claré, vous dictez ce qui vous trotte dans la tête : il le transforme en tâches et en notes, et vous les ressort au bon moment. 7 jours d'essai, sans carte."]
+cta: ["Le vide-tête du soir, à la voix", "Dans Claré, vous dictez ce qui vous trotte dans la tête : il le transforme en tâches et en notes, et vous les ressort au bon moment. 14 jours d'essai, sans carte."]
 faq:
   - ["Pourquoi a-t-on les idées qui tournent le soir ?", "Parce que c'est souvent le premier moment calme de la journée : les tâches en suspens, les mails non répondus et les décisions repoussées remontent. Les écrire ailleurs que dans sa tête aide à les laisser de côté jusqu'au lendemain."]
   - ["Faut-il écrire à la main ou sur son téléphone ?", "Peu importe le support, du moment que tout arrive au même endroit et que vous le relisez le lendemain. Si vous écrivez sur le téléphone, faites-le avant l'heure sans écran, pas au lit."]

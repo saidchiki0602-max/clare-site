@@ -11,7 +11,7 @@ updated: "2026-12-07"
 published: "2026-12-07"
 sources:
   - ["Santé publique France — Activité physique, sédentarité et alimentation : résultats des Baromètres (temps assis, fréquence recommandée par l'Anses)", "https://www.santepubliquefrance.fr/index.php/nutrition-et-activite-physique/activite-physique-sedentarite-et-alimentation-resultats-des-barometres-de-sante-publique-france"]
-cta: ["Chaque matin, le chemin le plus court", "Claré vous propose les quelques actions du jour à partir de votre agenda et de vos priorités. 7 jours d'essai, sans carte."]
+cta: ["Chaque matin, le chemin le plus court", "Claré vous propose les quelques actions du jour à partir de votre agenda et de vos priorités. 14 jours d'essai, sans carte."]
 faq:
   - ["Comment améliorer sa gestion du temps quand on est indépendant ?", "Découpez-la en blocs : un bloc de travail profond le matin pour la tâche la plus importante, un bloc d'échanges (appels, rendez-vous, messages), un bloc administratif court, et un bloc perso protégé (sport, repas, famille). Fixez trois tâches importantes, pas plus."]
   - ["Combien de tâches prévoir par jour ?", "Trois tâches importantes, plus les petites choses regroupées dans un créneau. Une liste de quinze tâches donne le sentiment d'échouer tous les soirs."]

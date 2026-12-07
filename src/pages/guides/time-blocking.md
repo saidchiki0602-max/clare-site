@@ -9,7 +9,7 @@ tldr: "Le <strong>time blocking</strong>, c'est planifier sa journée en blocs d
 minutes: 5
 updated: "2026-12-07"
 published: "2026-12-07"
-cta: ["Vos blocs, posés pour vous", "Claré place vos priorités dans l'agenda, signale les conflits et lance une session focus sur la tâche du bloc. 7 jours d'essai, sans carte."]
+cta: ["Vos blocs, posés pour vous", "Claré place vos priorités dans l'agenda, signale les conflits et lance une session focus sur la tâche du bloc. 14 jours d'essai, sans carte."]
 faq:
   - ["Qu'est-ce que le time blocking ?", "C'est une méthode de gestion du temps qui consiste à découper sa journée en blocs réservés dans l'agenda, chacun consacré à une tâche ou à un type de tâches. La liste de tâches dit quoi faire ; le time blocking dit quand."]
   - ["Combien de temps doit durer un bloc ?", "De 30 minutes à 2 heures le plus souvent. Les tâches qui demandent de la concentration gagnent à avoir des blocs de 90 minutes à 2 heures ; les petites tâches se regroupent dans un bloc de 30 à 45 minutes."]

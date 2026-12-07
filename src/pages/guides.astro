@@ -17,7 +17,7 @@ const list = { "@context": "https://schema.org", "@type": "ItemList", itemListEl
   </div></header>
   <section><div class="wrap">
     <div class="gl">{guides.map((g) => <a href={L(`/guides/${g.slug}/`, here)}><b>{g.title}</b><span>{g.teaser}</span></a>)}</div>
-    <div class="cta-g" style="margin-top:40px"><div><h3>Ces méthodes, appliquées pour vous</h3><p>Claré prépare votre semaine, propose vos actions du jour et range ce que vous lui dictez le soir. 7 jours d'essai, sans carte.</p></div><a class="btn g" href={SIGNUP}>Essayer Claré</a></div>
+    <div class="cta-g" style="margin-top:40px"><div><h3>Ces méthodes, appliquées pour vous</h3><p>Claré prépare votre semaine, propose vos actions du jour et range ce que vous lui dictez le soir. 14 jours d'essai, sans carte.</p></div><a class="btn g" href={SIGNUP}>Essayer Claré</a></div>
   </div></section>
   <Faq items={d.faq as [string, string][]} title="À propos de ces guides" />
 </Base>

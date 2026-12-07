@@ -11,7 +11,7 @@ updated: "2026-12-07"
 published: "2026-12-07"
 sources:
   - ["Santé publique France — Sommeil : les enjeux de santé (horaires réguliers, 7 heures minimum pour l'adulte)", "https://www.santepubliquefrance.fr/index.php/sommeil/les-enjeux-de-sante"]
-cta: ["Votre matin, déjà préparé", "Chaque matin, l'accueil de Claré vous montre les quelques actions du jour : vous n'avez plus qu'à commencer. 7 jours d'essai, sans carte."]
+cta: ["Votre matin, déjà préparé", "Chaque matin, l'accueil de Claré vous montre les quelques actions du jour : vous n'avez plus qu'à commencer. 14 jours d'essai, sans carte."]
 faq:
   - ["Qu'est-ce qu'une bonne routine matinale ?", "Une suite courte de gestes, toujours dans le même ordre, qui vous amène à votre première tâche importante sans passer par le téléphone. Vingt à trente minutes suffisent."]
   - ["Faut-il se lever à 5 h pour avoir une routine matinale ?", "Non. Ce qui compte, c'est la régularité et un sommeil suffisant. Santé publique France recommande au moins sept heures de sommeil pour un adulte et des horaires réguliers."]
