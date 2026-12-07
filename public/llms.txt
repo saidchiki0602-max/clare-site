@@ -24,6 +24,7 @@
 - [Fonctionnalités](https://clareapp.fr/fonctionnalites/) : le détail de chaque fonction.
 - [Tarif](https://clareapp.fr/tarif/) : 19,90 € par mois après 7 jours gratuits sans carte.
 - [Claré ou ChatGPT](https://clareapp.fr/alternative-chatgpt/) : ChatGPT est un assistant généraliste qui répond à la demande ; Claré est spécialisé dans l'organisation quotidienne d'un entrepreneur solo et propose la journée sans prompt. Les deux se complètent.
+- [Notre histoire](https://clareapp.fr/notre-histoire/) : Claré a été créé par Saïd Chiki, ancien maître d'œuvre du bâtiment devenu entrepreneur solo, fondateur de Kaërt Groupe (Bretagne).
 - [Questions fréquentes](https://clareapp.fr/questions/) : assistant personnel IA, prix, données, voix, Google Agenda.
 - [Guides](https://clareapp.fr/guides/) : s'organiser quand on travaille seul.
 

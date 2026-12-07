@@ -10,8 +10,8 @@ const here = Astro.url.pathname;
 <Base title={d.title} description={d.description} path="/questions/">
   <header class="ghero"><div class="wrap">
     <div class="lbl">Questions</div>
-    <h1>Questions fréquentes sur Claré, votre assistant personnel</h1>
-    <p class="lead">Les réponses courtes aux questions qu'on nous pose le plus. Une autre question ? Écrivez-nous depuis l'appli, ou consultez les <a href={L('/fonctionnalites/', here)} style="color:var(--gold)">fonctionnalités</a> et la <a href={PRIVACY_APP} style="color:var(--gold)">politique de confidentialité</a>.</p>
+    <h1>Questions fréquentes sur Claré, ton assistant personnel</h1>
+    <p class="lead">Les réponses courtes aux questions qu'on nous pose le plus. Une autre question ? Écris-nous depuis l'appli, ou consulte les <a href={L('/fonctionnalites/', here)} style="color:var(--gold)">fonctionnalités</a> et la <a href={PRIVACY_APP} style="color:var(--gold)">politique de confidentialité</a>.</p>
   </div></header>
   <Faq items={d.faq as [string, string][]} title="Les questions qu'on nous pose" />
   <Final />

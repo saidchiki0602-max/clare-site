@@ -5,23 +5,23 @@ import Final from '../components/Final.astro';
 import { SIGNUP } from '../lib/app';
 import d from '../data/pages/fonctionnalites.json';
 const blocs: [string, string, string, string[]][] = [
-  ['☀️', 'Accueil du jour', "Chaque matin, l'application d'organisation personnelle vous montre les quelques actions qui comptent, pas une liste interminable. Chaque carte mène droit à l'action : voir un rendez-vous, lancer une séance, ouvrir une recette.", ["Propositions recalculées à partir de votre agenda, de vos tâches et de vos objectifs", "Vos indicateurs du moment : énergie, séances de sport, dépenses du mois", "Accès direct à la discussion avec Claré"]],
-  ['💬', 'Discussion avec Claré', "Votre assistant personnel IA répond, conseille et ajuste. Vous lui parlez comme à quelqu'un qui connaît votre semaine.", ["Conseils, ajustements, idées et organisation", "Ses suggestions vous sont présentées avant d'être appliquées", "Dictée vocale : parlez naturellement"]],
+  ['☀️', 'Accueil du jour', "Chaque matin, l'application d'organisation personnelle te montre les quelques actions qui comptent, pas une liste interminable. Chaque carte mène droit à l'action : voir un rendez-vous, lancer une séance, ouvrir une recette.", ["Propositions recalculées à partir de ton agenda, de tes tâches et de tes objectifs", "Tes indicateurs du moment : énergie, séances de sport, dépenses du mois", "Accès direct à la discussion avec Claré"]],
+  ['💬', 'Discussion avec Claré', "Ton assistant personnel IA répond, conseille et ajuste. Tu lui parles comme à quelqu'un qui connaît ta semaine.", ["Conseils, ajustements, idées et organisation", "Ses suggestions te sont présentées avant d'être appliquées", "Dictée vocale : parle naturellement"]],
   ['📅', 'Agenda, tâches et lieux', "Rendez-vous et tâches au même endroit, reliés à Google Agenda.", ["Synchronisation avec Google Agenda", "Conflits entre rendez-vous signalés", "Lieux habituels enregistrés : Claré regroupe les rendez-vous proches", "Tâches en retard archivées en un geste"]],
   ['🎯', 'Mode focus', "Pour avancer sur une seule chose, sans se disperser.", ["Une session sur une tâche choisie", "Notes d'avancement : idées, blocages résolus", "Aide de Claré pour découper une tâche qui bloque"]],
-  ['🗓️', 'Préparer sa semaine', "Le dimanche, dix minutes suffisent : vous donnez vos priorités, vos jours de sport, vos contraintes (un déplacement, un invité), Claré prépare un brief de semaine.", ["Brief de semaine généré par Claré", "Vous acceptez, et les tâches arrivent dans l'agenda", "Si un imprévu tombe, Claré propose de réorganiser"]],
-  ['🥗', 'Repas et recettes', "Manger correctement quand on n'a pas le temps d'y penser.", ["Plan repas de la semaine selon votre régime, votre budget et votre temps", "Liste de courses tirée du plan", "« Une envie ? » : une recette avec ce qu'il reste dans le frigo", "Recettes enregistrées, retrouvées en un clic"]],
-  ['🏋️', 'Sport', "Tenir ses séances, même avec un agenda chargé.", ["Mode séance en direct : dictez « 4 × 10 squats, 60 kg »", "Historique des séances et analyse par Claré", "Connexion Strava bientôt disponible"]],
+  ['🗓️', 'Préparer sa semaine', "Le dimanche, dix minutes suffisent : tu donnes tes priorités, tes jours de sport, tes contraintes (un déplacement, un invité), Claré prépare un brief de semaine.", ["Brief de semaine généré par Claré", "Tu acceptes, et les tâches arrivent dans l'agenda", "Si un imprévu tombe, Claré propose de réorganiser"]],
+  ['🥗', 'Repas et recettes', "Manger correctement quand on n'a pas le temps d'y penser.", ["Plan repas de la semaine selon ton régime, ton budget et ton temps", "Liste de courses tirée du plan", "« Une envie ? » : une recette avec ce qu'il reste dans le frigo", "Recettes enregistrées, retrouvées en un clic"]],
+  ['🏋️', 'Sport', "Tenir ses séances, même avec un agenda chargé.", ["Mode séance en direct : dicte « 4 × 10 squats, 60 kg »", "Historique des séances et analyse par Claré", "Connexion Strava bientôt disponible"]],
   ['📓', 'Journal du soir', "Trente secondes pour faire le point et vider sa tête.", ["Énergie physique, humeur, dépenses du jour", "Vide-tête du soir : ce qui tourne en boucle devient tâches et notes", "Analyse personnalisée de la journée par Claré"]],
   ['💡', 'Idées', "Ne plus perdre une idée notée sur un coin de ticket.", ["Capture en une ligne, perso ou pro", "Classement automatique par projet"]],
-  ['📊', 'Bilan de semaine', "Vos actions quotidiennes face à vos objectifs réels.", ["Projets, sessions focus, sport, dépenses de la semaine", "Bilan rédigé par Claré, avec une piste concrète pour la semaine suivante"]],
+  ['📊', 'Bilan de semaine', "Tes actions quotidiennes face à tes objectifs réels.", ["Projets, sessions focus, sport, dépenses de la semaine", "Bilan rédigé par Claré, avec une piste concrète pour la semaine suivante"]],
 ];
 ---
 <Base title={d.title} description={d.description} path="/fonctionnalites/">
   <header class="ghero"><div class="wrap">
     <div class="lbl">Fonctionnalités</div>
-    <h1>Une application d'organisation personnelle qui pense avec vous</h1>
-    <p class="lead">Claré réunit votre agenda, vos tâches, vos repas, votre sport et vos idées, et son IA en tire chaque jour le chemin le plus court. Voici tout ce qu'il fait, sans jargon.</p>
+    <h1>Une application d'organisation personnelle qui pense avec toi</h1>
+    <p class="lead">Claré réunit ton agenda, tes tâches, tes repas, ton sport et tes idées, et son IA en tire chaque jour le chemin le plus court. Voici tout ce qu'il fait, sans jargon.</p>
   </div></header>
   <section><div class="wrap">
     <div class="g3" style="margin-top:0">{blocs.map(([ic, t, p, li]) => <div class="c"><div class="ic">{ic}</div><h2 style="font-size:1.3rem;margin-top:14px">{t}</h2><p>{p}</p><ul style="margin:12px 0 0;padding-left:18px;color:var(--ink2);font-size:15px">{li.map((x) => <li style="margin:5px 0">{x}</li>)}</ul></div>)}</div>

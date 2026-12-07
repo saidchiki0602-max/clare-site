@@ -4,11 +4,11 @@
   "faq": [
     [
       "Que se passe-t-il à la fin de l'essai gratuit ?",
-      "Rien n'est prélevé : vous n'avez donné aucune carte. Si Claré vous a été utile, vous vous abonnez depuis l'appli pour continuer à utiliser son IA. Sinon, vous n'avez rien à faire."
+      "Rien n'est prélevé : tu n'as donné aucune carte. Si Claré t'a été utile, tu t'abonnes depuis l'appli pour continuer à utiliser son IA. Sinon, tu n'as rien à faire."
     ],
     [
       "Puis-je résilier quand je veux ?",
-      "Oui. L'abonnement est sans engagement : vous le résiliez vous-même depuis l'appli, en un clic, dans l'espace de paiement."
+      "Oui. L'abonnement est sans engagement : tu le résilies toi-même depuis l'appli, en un clic, dans l'espace de paiement."
     ],
     [
       "Y a-t-il une offre annuelle ou pour les équipes ?",
@@ -16,7 +16,7 @@
     ],
     [
       "Comment se fait le paiement ?",
-      "Par carte, via Stripe, prestataire de paiement sécurisé. Claré ne voit ni ne conserve votre numéro de carte."
+      "Par carte, via Stripe, prestataire de paiement sécurisé. Claré ne voit ni ne conserve ton numéro de carte."
     ]
   ]
 }

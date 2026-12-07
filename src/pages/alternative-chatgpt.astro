@@ -9,7 +9,7 @@ const here = Astro.url.pathname;
 const rows: [string, string, string][] = [
   ["À quoi il sert", "À presque tout : écrire, résumer, chercher, coder, créer des images", "À une chose : organiser le quotidien d'un entrepreneur solo"],
   ["Comment on s'en sert", "On ouvre une conversation et on formule sa demande", "On ouvre l'appli : la journée est déjà proposée"],
-  ["Ce qu'il sait de vous", "Ce que vous lui dites, selon la mémoire de votre formule", "Votre profil, votre agenda, vos tâches, vos repas, vos séances, rangés par écran"],
+  ["Ce qu'il sait de toi", "Ce que tu lui dis, selon la mémoire de ta formule", "Ton profil, ton agenda, tes tâches, tes repas, tes séances, rangés par écran"],
   ["Agenda", "Via des connexions à configurer", "Agenda intégré, relié à Google Agenda, conflits signalés"],
   ["Repas et courses", "Sur demande, dans une conversation", "Plan de la semaine, liste de courses et recettes enregistrés"],
   ["Sport", "Sur demande, dans une conversation", "Séance en direct, sets dictés, historique"],
@@ -21,32 +21,32 @@ const rows: [string, string, string][] = [
   <header class="ghero"><div class="wrap">
     <div class="lbl">Comparatif</div>
     <h1>Une alternative à ChatGPT pour s'organiser au quotidien</h1>
-    <p class="lead">ChatGPT est un excellent assistant généraliste. Si vous cherchez une alternative à ChatGPT pour tenir vos journées, votre agenda, vos repas et votre semaine sans rien réexpliquer, Claré est fait pour ça — et seulement pour ça.</p>
+    <p class="lead">ChatGPT est un excellent assistant généraliste. Si tu cherches une alternative à ChatGPT pour tenir tes journées, ton agenda, tes repas et ta semaine sans rien réexpliquer, Claré est fait pour ça — et seulement pour ça.</p>
   </div></header>
   <article class="wrap"><div class="prose" style="max-width:860px">
-    <div class="tldr"><div class="lbl">L'essentiel</div><p><strong>ChatGPT répond quand on lui demande.</strong> Claré propose sans qu'on demande : chaque matin, il vous montre les quelques actions du jour à partir de votre agenda, de vos tâches et de vos objectifs. Les deux ne se remplacent pas : l'un produit, l'autre organise.</p></div>
+    <div class="tldr"><div class="lbl">L'essentiel</div><p><strong>ChatGPT répond quand on lui demande.</strong> Claré propose sans qu'on demande : chaque matin, il te montre les quelques actions du jour à partir de ton agenda, de tes tâches et de tes objectifs. Les deux ne se remplacent pas : l'un produit, l'autre organise.</p></div>
     <h2>ChatGPT et Claré, côte à côte</h2>
     <table><thead><tr><th></th><th>ChatGPT</th><th>Claré</th></tr></thead><tbody>
       {rows.map(([a, b, c]) => <tr><td><strong>{a}</strong></td><td>{b}</td><td>{c}</td></tr>)}
     </tbody></table>
-    <p class="disc" style="margin-top:0">Comparaison d'usage établie le 7 décembre 2026. Les fonctions de ChatGPT évoluent vite et dépendent de la formule choisie : vérifiez sur le site d'OpenAI.</p>
+    <p class="disc" style="margin-top:0">Comparaison d'usage établie le 7 décembre 2026. Les fonctions de ChatGPT évoluent vite et dépendent de la formule choisie : vérifie sur le site d'OpenAI.</p>
     <h2>Ce que ChatGPT fait mieux</h2>
-    <p>Soyons clairs : pour rédiger un mail délicat, résumer un document, chercher une information, écrire du code ou créer une image, ChatGPT est l'outil qu'il vous faut. Claré ne cherche pas à le concurrencer là-dessus.</p>
+    <p>Soyons clairs : pour rédiger un mail délicat, résumer un document, chercher une information, écrire du code ou créer une image, ChatGPT est l'outil qu'il te faut. Claré ne cherche pas à le concurrencer là-dessus.</p>
     <h2>Ce que Claré fait différemment</h2>
     <ul>
-      <li><strong>Rien à demander.</strong> Pas de prompt à écrire chaque matin : l'accueil affiche déjà votre journée.</li>
-      <li><strong>Rien à réexpliquer.</strong> Votre régime, vos jours de sport, vos lieux, vos priorités sont enregistrés une fois.</li>
-      <li><strong>Des écrans, pas une conversation.</strong> Votre plan repas, votre agenda, vos séances restent là, consultables d'un geste.</li>
+      <li><strong>Rien à demander.</strong> Pas de prompt à écrire chaque matin : l'accueil affiche déjà ta journée.</li>
+      <li><strong>Rien à réexpliquer.</strong> Ton régime, tes jours de sport, tes lieux, tes priorités sont enregistrés une fois.</li>
+      <li><strong>Des écrans, pas une conversation.</strong> Ton plan repas, ton agenda, tes séances restent là, consultables d'un geste.</li>
       <li><strong>Des rituels.</strong> Le brief du matin, le vide-tête du soir, la préparation du dimanche : Claré donne un rythme, pas seulement des réponses.</li>
       <li><strong>Pro et perso ensemble.</strong> Le rendez-vous client et les courses vivent dans la même tête ; ils vivent dans la même appli.</li>
     </ul>
     <h2>Lequel choisir ?</h2>
-    <p><strong>Vous voulez un outil pour produire</strong> (textes, analyses, idées) : ChatGPT.</p>
-    <p><strong>Vous voulez arrêter de tout porter de tête</strong> et qu'on vous dise chaque matin par quoi commencer : Claré.</p>
-    <p><strong>Vous voulez les deux</strong> : beaucoup d'entrepreneurs utilisent un assistant généraliste pour produire et Claré pour s'organiser.</p>
-    <div class="cta-g"><div><h3>Le plus simple, c'est de comparer vous-même</h3><p>7 jours gratuits, sans carte bancaire. Si Claré ne vous fait pas gagner de temps, vous n'avez rien à annuler.</p></div><a class="btn g" href={SIGNUP}>Essayer Claré</a></div>
+    <p><strong>Tu veux un outil pour produire</strong> (textes, analyses, idées) : ChatGPT.</p>
+    <p><strong>Tu veux arrêter de tout porter de tête</strong> et qu'on te dise chaque matin par quoi commencer : Claré.</p>
+    <p><strong>Tu veux les deux</strong> : beaucoup d'entrepreneurs utilisent un assistant généraliste pour produire et Claré pour s'organiser.</p>
+    <div class="cta-g"><div><h3>Le plus simple, c'est de comparer toi-même</h3><p>7 jours gratuits, sans carte bancaire. Si Claré ne te fait pas gagner de temps, tu n'as rien à annuler.</p></div><a class="btn g" href={SIGNUP}>Essayer Claré</a></div>
     <p style="margin-top:24px">À lire aussi : <a href={L('/fonctionnalites/', here)}>toutes les fonctionnalités de Claré</a> et le guide <a href={L('/guides/charge-mentale-entrepreneur/', here)}>charge mentale de l'entrepreneur</a>.</p>
   </div></article>
-  <Faq items={d.faq as [string, string][]} title="Claré et ChatGPT : vos questions" />
+  <Faq items={d.faq as [string, string][]} title="Claré et ChatGPT : tes questions" />
   <Final />
 </Base>

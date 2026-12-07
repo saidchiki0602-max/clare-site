@@ -16,6 +16,7 @@ Même gabarit « usine à sites » que travauxsanspiege.fr et kaertgroupe.com : 
 - `npm run preview` — aperçu en fichiers plats. `npm run check` — build + audit, comme GitHub Actions.
 
 ## Règles
+0. Pages de vente au tutoiement (comme l'appli), guides au vouvoiement. Angle : délégation.
 1. Ton « assistant perso », jamais « assistant de vie ». Cible : entrepreneurs solo. Aucun exemple BTP.
 2. On ne décrit que ce que l'appli fait vraiment. Pas de témoignage inventé.
 3. Chaque page répond à sa question dans ses deux premières lignes et porte une FAQ balisée.

@@ -1,11 +1,23 @@
 {
   "title": "Claré — l'assistant personnel IA des entrepreneurs solo",
-  "description": "Claré, assistant personnel IA : chaque matin votre journée proposée, agenda, tâches, repas, sport et semaine préparée. Essai gratuit 7 jours, sans carte.",
+  "description": "Claré, assistant personnel IA des entrepreneurs solo : tu dictes, il range. Semaine préparée, journée proposée, repas, sport. Essai 7 jours sans carte.",
   "app": "Assistant personnel IA pour entrepreneurs solo : accueil qui propose les actions du jour, discussion avec Claré, agenda relié à Google Agenda, mode focus, journal (énergie, humeur, dépenses, séances), plan repas et recettes, séance de sport en direct, préparation de la semaine le dimanche, idées classées automatiquement, dictée vocale partout.",
   "faq": [
-    ["Qu'est-ce que Claré ?", "Claré est un assistant personnel IA pour les entrepreneurs qui travaillent seuls. Chaque matin, il vous propose les quelques actions qui comptent aujourd'hui, à partir de votre agenda, de vos tâches, de vos objectifs de sport et de repas. Vous lui parlez ou vous lui écrivez, il range et vous rappelle au bon moment."],
-    ["Claré est-il fait pour moi ?", "Si vous êtes indépendant, freelance, consultant, commerçant ou dirigeant d'une petite structure, et que vous gérez seul votre agenda, vos clients et votre vie perso, oui. Claré n'est pas un outil d'équipe : c'est un assistant pour une personne."],
-    ["Combien coûte Claré ?", "7 jours d'essai gratuit, sans carte bancaire, puis 19,90 € par mois, sans engagement. Vous arrêtez quand vous voulez, en un clic."],
-    ["Faut-il installer une application ?", "Non. Claré s'ouvre dans le navigateur de votre téléphone ou de votre ordinateur. Sur téléphone, vous pouvez l'ajouter à votre écran d'accueil pour l'ouvrir comme une application."]
+    [
+      "Qu'est-ce que Claré ?",
+      "Claré est un assistant personnel IA pour les entrepreneurs qui travaillent seuls. Tu lui dictes ou tu lui écris ce que tu as en tête ; il range, croise avec ton agenda, et chaque matin il te propose les quelques actions qui comptent : rendez-vous, tâches, repas, sport."
+    ],
+    [
+      "Claré est-il fait pour moi ?",
+      "Si tu es indépendant, freelance, consultant, commerçant ou dirigeant d'une petite structure, et que tu gères seul ton agenda, tes clients et ta vie perso, oui. Claré n'est pas un outil d'équipe : c'est un assistant pour une personne."
+    ],
+    [
+      "Combien coûte Claré ?",
+      "7 jours d'essai gratuit, sans carte bancaire, puis 19,90 € par mois, sans engagement. Tu arrêtes quand tu veux, en un clic."
+    ],
+    [
+      "En quoi c'est différent de ChatGPT ?",
+      "ChatGPT répond quand tu lui demandes. Claré te connaît déjà (ton régime, tes jours de sport, tes priorités) et c'est lui qui vient vers toi : le matin, le soir, le dimanche."
+    ]
   ]
 }

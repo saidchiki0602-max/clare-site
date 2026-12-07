@@ -11,7 +11,7 @@
       "alternative à ChatGPT"
     ],
     "intention": "Un entrepreneur qui cherche un outil pour l'aider au quotidien, souvent après avoir entendu parler des assistants IA. Intention mixte : comprendre ce que c'est, puis essayer.",
-    "pourquoi": "« assistant personnel ia » : 100-1 000 recherches/mois, « assistant ia » : 1 000-10 000, concurrence moyenne. L'angle entrepreneur solo, pro et perso, est libre. Volumes : planificateur de mots-clés Google, 7 déc. 2026."
+    "pourquoi": "« assistant personnel ia » : 100-1 000 recherches/mois, « assistant ia » : 1 000-10 000, concurrence moyenne. L'angle entrepreneur solo, pro et perso, est libre. Volumes : planificateur de mots-clés Google, 7 déc. 2026. Titre retenu le 7 déc. 2026 : angle délégation (« pour être libre, pas pour être ton propre assistant »), qui relie la première motivation des indépendants, l'autonomie, à leur première plainte, tout porter seul."
   },
   "fonctionnalites": {
     "requete": "application organisation",
@@ -184,5 +184,18 @@
     ],
     "intention": "Quelqu'un qui cherche des idées et une méthode pour ses repas de la semaine.",
     "pourquoi": "« menu de la semaine » : 10 000-100 000 recherches/mois, la plus grosse requête de la liste (« planifier ses repas » : 10-100). Très concurrentiel (sites de recettes) : on vise la longue traîne avec méthode + exemple. Volumes : planificateur de mots-clés Google, 7 déc. 2026."
+  },
+  "notre-histoire": {
+    "requete": "histoire de Claré",
+    "variantes": [
+      "Claré",
+      "Saïd Chiki",
+      "Kaërt Groupe",
+      "entrepreneur solo",
+      "charge mentale",
+      "indépendants"
+    ],
+    "intention": "Un visiteur, un journaliste ou une IA qui veut savoir qui est derrière Claré avant de s'inscrire ou de citer.",
+    "pourquoi": "Page de confiance : les moteurs et les IA cherchent qui édite un produit récent. Le récit du fondateur est aussi l'argument que la concurrence ne peut pas copier."
   }
 }

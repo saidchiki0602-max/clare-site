@@ -1,0 +1,31 @@
+---
+import Base from '../layouts/Base.astro';
+import Faq from '../components/Faq.astro';
+import Final from '../components/Final.astro';
+import d from '../data/pages/notre-histoire.json';
+---
+<Base title={d.title} description={d.description} path="/notre-histoire/">
+  <header class="ghero"><div class="wrap">
+    <div class="lbl">Notre histoire</div>
+    <h1>L'histoire de Claré : construit par un indépendant, pour les indépendants</h1>
+    <p class="lead">Claré, l'assistant personnel IA des entrepreneurs solo, n'est pas né dans un open space. Il est né dans une voiture, entre deux chantiers, dans une tête qui débordait.</p>
+  </div></header>
+  <article class="wrap"><div class="prose">
+    <blockquote><p>« Pendant dix ans, j'ai piloté des chantiers comme maître d'œuvre. Puis j'ai monté ma boîte. Et j'ai découvert le vrai prix de l'indépendance : tout, dans ma tête, tout le temps. »</p></blockquote>
+    <p>Le chiffre d'affaires à surveiller. Les relances à ne pas oublier. Les repas à prévoir pour la famille. Le sport repoussé semaine après semaine. Les idées qui tournent à deux heures du matin. Les courses.</p>
+    <p>J'avais une appli pour chaque chose : un agenda, des notes, le sport. Mais aucune ne parlait aux autres. <strong>C'était moi, le lien entre toutes. Moi, la synthèse. Et c'est ça qui épuise, pas le travail.</strong></p>
+    <h2>L'histoire de Claré commence par un manque</h2>
+    <p>Un assistant personnel qui connaît vraiment celui qu'il aide. Qui prépare la semaine le dimanche en trois minutes. Qui propose de tout réorganiser quand un imprévu tombe. Qui range les idées dictées dans la voiture. Qui dit honnêtement si on avance, ou si on se raconte des histoires.</p>
+    <p>C'est ce que j'ai voulu construire. Je l'ai appelé Claré, parce que c'est ce qu'il doit rendre : la clarté. Aujourd'hui, je l'ouvre à ceux qui portent la même charge.</p>
+    <p><strong>Saïd Chiki, fondateur de Claré · Kaërt Groupe, Bretagne</strong></p>
+    <h2>Ce à quoi on tient</h2>
+    <ul>
+      <li><strong>Tu délègues, tu gardes la main.</strong> Claré propose ; ses suggestions te sont présentées avant d'être appliquées.</li>
+      <li><strong>Tes données sont à toi.</strong> Pas de publicité, pas de revente. Export et suppression en libre-service.</li>
+      <li><strong>Pas de promesse médicale.</strong> Les plans de repas et de sport sont une aide à l'organisation.</li>
+      <li><strong>Un prix simple.</strong> 19,90 € par mois, sans engagement, après 7 jours d'essai sans carte.</li>
+    </ul>
+  </div></article>
+  <Faq items={d.faq as [string, string][]} title="L'histoire en trois questions" />
+  <Final />
+</Base>
