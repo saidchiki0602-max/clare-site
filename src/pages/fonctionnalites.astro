@@ -25,6 +25,21 @@ const blocs: [string, string, string, string[]][] = [
   </div></header>
   <section><div class="wrap">
     <div class="g3" style="margin-top:0">{blocs.map(([ic, t, p, li]) => <div class="c"><div class="ic">{ic}</div><h2 style="font-size:1.3rem;margin-top:14px">{t}</h2><p>{p}</p><ul style="margin:12px 0 0;padding-left:18px;color:var(--ink2);font-size:15px">{li.map((x) => <li style="margin:5px 0">{x}</li>)}</ul></div>)}</div>
+  </div></section>
+  <section style="background:var(--bg1);border-block:1px solid var(--line)"><div class="wrap split">
+    <div>
+      <div class="lbl">Il te connaît</div>
+      <h2 style="margin-top:12px">Cinq minutes pour faire connaissance, des semaines de temps gagné.</h2>
+      <p class="sub" style="margin-top:16px">Au départ, Claré te pose quelques questions. Plus il te connaît, plus ses propositions tombent juste.</p>
+    </div>
+    <ol class="steps">
+      <li><b>Ta situation</b><span>Ton activité, ta façon de travailler, ce qui te pèse le plus au quotidien.</span></li>
+      <li><b>Tes objectifs</b><span>Sport, alimentation, régime, jours d'entraînement, temps pour cuisiner, budget courses.</span></li>
+      <li><b>Tes lieux, quand tu veux</b><span>Domicile, bureau, lieux habituels : Claré te les suggère quand tu planifies un rendez-vous.</span></li>
+      <li><b>Ta première journée</b><span>L'accueil te propose déjà tes premières actions.</span></li>
+    </ol>
+  </div></section>
+  <section><div class="wrap">
     <div class="cta-g" style="margin-top:40px"><div><h3>Le plus simple, c'est d'essayer</h3><p>14 jours gratuits, sans carte bancaire. Toutes les fonctionnalités sont ouvertes pendant l'essai.</p></div><a class="btn g" href={SIGNUP}>Essayer Claré</a></div>
   </div></section>
   <Faq items={d.faq as [string, string][]} title="Questions sur les fonctionnalités" />

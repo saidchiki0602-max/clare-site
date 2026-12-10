@@ -1,5 +1,5 @@
 ---
-// Accueil : promesse, problème, une journée avec Claré, ce qu'il fait, comment il apprend, tarif, guides, FAQ.
+// Accueil : promesse, problème, gains, tout-en-un, écrans, ChatGPT, tarif, guides, FAQ. Court : le détail vit dans Fonctionnalités et les guides.
 import Base from '../layouts/Base.astro';
 import Faq from '../components/Faq.astro';
 import Final from '../components/Final.astro';
@@ -16,7 +16,7 @@ const app = { "@context": "https://schema.org", "@type": "SoftwareApplication", 
   <div>
     <div class="lbl">Pour ceux qui travaillent seuls</div>
     <h1 style="margin-top:14px">T'as monté ta boîte pour être libre. <em>Pas pour être ton propre assistant.</em><span style="display:block;font-family:var(--body);font-size:max(16px,.36em);font-weight:600;letter-spacing:0;color:rgba(255,255,255,.88);margin-top:16px;line-height:1.4">Claré, l'assistant personnel IA des entrepreneurs solo. Tu délègues, il s'en occupe.</span></h1>
-    <p>Planning, repas, sport, idées, relances : tout ce que tu portes de tête, tu le dictes à Claré. Chaque matin, il te donne ton briefing et les quelques actions qui comptent. Et ça marche pour tous ceux qui ont trop de choses en tête.</p>
+    <p>Tout ce que tu portes de tête, tu le dictes. Chaque matin, Claré te donne les quelques actions qui comptent.</p>
     <div class="cta"><a class="btn g" href={SIGNUP}>Essayer gratuitement 14 jours</a><a class="btn gh" href={L('/fonctionnalites/', here)}>Voir ce qu'il fait</a></div>
     <div class="fine"><b>Sans carte bancaire</b> · puis 19,90 € / mois, sans engagement · sur téléphone et ordinateur</div>
   </div>
@@ -42,35 +42,22 @@ const app = { "@context": "https://schema.org", "@type": "SoftwareApplication", 
     <h2 style="margin-top:12px">Chaque semaine, tu fais deux métiers : le tien, et celui de ton assistant.</h2>
   </div>
   <div>
-    <p class="sub">Planifier la semaine. Penser aux relances. Décider quoi manger. Caser le sport. Retrouver l'idée notée nulle part. Ce deuxième métier ne t'a jamais rapporté un euro, et c'est lui qui t'épuise — pas ton travail.</p>
-    <p class="sub" style="margin-top:16px">Claré n'est pas un logiciel de plus à remplir. Tu lui dis les choses comme elles viennent, à l'écrit ou à la voix. Il range, il croise avec ton agenda, et il te ressort la bonne chose au bon moment.</p>
+    <p class="sub">Planifier, relancer, décider quoi manger, caser le sport. Ce deuxième métier ne te rapporte rien, et c'est lui qui t'épuise.</p>
+    <p class="sub" style="margin-top:16px">Avec Claré, tu dis les choses comme elles viennent. Il range et te ressort la bonne chose au bon moment.</p>
   </div>
 </div></section>
 
-<section class="dark" id="journee"><div class="wrap">
-  <div class="lbl">Une journée avec Claré</div>
-  <h2 style="margin-top:12px">Ce que tu délègues à Claré, du matin au dimanche soir.</h2>
-  <div class="day">
-    <div class="st"><div class="hr">Le matin</div><h3 style="color:#fff">Ta journée, déjà triée</h3><p style="color:rgba(255,255,255,.74)">L'accueil te montre les quelques actions du jour, pas une liste de quarante tâches. Rendez-vous, relances, séance de sport, repas : chaque carte mène directement à ce qu'il faut faire.</p></div>
-    <div class="st"><div class="hr">En journée</div><h3 style="color:#fff">Concentré sur une chose à la fois</h3><p style="color:rgba(255,255,255,.74)">Le mode focus lance une session sur une tâche et garde tes notes d'avancement. L'agenda se synchronise avec Google Agenda, avec les conflits entre rendez-vous signalés.</p></div>
-    <div class="st"><div class="hr">À midi</div><h3 style="color:#fff">Manger correctement sans y penser</h3><p style="color:rgba(255,255,255,.74)">Un plan repas pour la semaine, selon ton régime, ton budget et le temps que tu as. Ou dis ce qu'il reste dans le frigo : Claré propose une recette.</p></div>
-    <div class="st"><div class="hr">Le soir</div><h3 style="color:#fff">Vider sa tête avant de dormir</h3><p style="color:rgba(255,255,255,.74)">Le vide-tête du soir : tu dictes ce qui tourne en boucle, Claré le transforme en tâches et en notes. Tu notes ton énergie, ton humeur, tes dépenses du jour en quelques secondes.</p></div>
-    <div class="st"><div class="hr">Le dimanche</div><h3 style="color:#fff">La semaine prête en trois minutes</h3><p style="color:rgba(255,255,255,.74)">Tu donnes tes priorités et tes contraintes. Claré prépare le brief de ta semaine ; tu l'acceptes, et ses tâches arrivent dans ton agenda.</p></div>
-  </div>
-</div></section>
 
 <section id="fonctions"><div class="wrap">
   <div class="lbl">Ce que tu y gagnes</div>
   <h2 style="margin-top:12px">Tout ton quotidien d'entrepreneur au même endroit. Et ta tête libre.</h2>
-  <div class="g4">
-    <div class="c"><div class="ic"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2M12 19.5v2M4.6 4.6l1.4 1.4M18 18l1.4 1.4M2.5 12h2M19.5 12h2M4.6 19.4L6 18M18 6l1.4-1.4"/></svg></div><h3>Tu sais quoi faire en ouvrant l'appli</h3><p>Chaque matin, l'accueil du jour te donne les quelques actions qui comptent. Plus de liste de quarante tâches.</p></div>
-    <div class="c"><div class="ic"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 12a8 8 0 0 1-11.6 7.1L4 20l1-4A8 8 0 1 1 20 12z"/></svg></div><h3>Une réponse sans tout réexpliquer</h3><p>Tu parles à Claré : il connaît déjà ta semaine. Il conseille, ajuste ta journée, répond.</p></div>
-    <div class="c"><div class="ic"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="5.5" width="16" height="14" rx="2"/><path d="M4 10h16M9 3.5v4M15 3.5v4"/></svg></div><h3>Plus de rendez-vous qui se chevauchent</h3><p>Ton agenda et tes tâches au même endroit, relié à Google Agenda, avec les conflits signalés.</p></div>
-    <div class="c"><div class="ic"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="4"/><circle cx="12" cy="12" r=".6" fill="currentColor"/></svg></div><h3>Tu avances vraiment sur ce qui compte</h3><p>Le mode focus : une tâche, une session, tes notes d'avancement. Sans te disperser.</p></div>
-    <div class="c"><div class="ic"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 3v8M5 3v5a2 2 0 0 0 4 0V3M7 11v10M16 3c-2 1-3 4-3 7h3v11"/></svg></div><h3>Tu manges bien sans y penser</h3><p>Le plan repas de la semaine, la liste de courses, une recette avec ce qui reste dans le frigo.</p></div>
-    <div class="c"><div class="ic"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6.5 9v6M17.5 9v6M4 10.5v3M20 10.5v3M6.5 12h11"/></svg></div><h3>Le sport tient dans ta semaine</h3><p>Séance en direct, sets dictés à la voix, historique : tu progresses sans carnet.</p></div>
-    <div class="c"><div class="ic"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-3.5 10.9c.6.5 1 1.2 1 2.1h5c0-.9.4-1.6 1-2.1A6 6 0 0 0 12 3z"/></svg></div><h3>Aucune idée perdue</h3><p>Tu notes tout, comme ça vient. Claré range chaque idée dans le bon projet.</p></div>
-    <div class="c"><div class="ic"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19h16"/><path d="M6 16l4-5 3 3 5-7"/></svg></div><h3>Tu vois tes progrès, sans culpabiliser</h3><p>Le bilan de la semaine compare tes actions à tes objectifs, et te propose la suite.</p></div>
+  <div class="g3">
+    <div class="c"><div class="ic"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2M12 19.5v2M4.6 4.6l1.4 1.4M18 18l1.4 1.4M2.5 12h2M19.5 12h2M4.6 19.4L6 18M18 6l1.4-1.4"/></svg></div><h3>Tu sais quoi faire en ouvrant l'appli</h3><p>Les quelques actions du jour, pas quarante tâches.</p></div>
+    <div class="c"><div class="ic"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="5.5" width="16" height="14" rx="2"/><path d="M4 10h16M9 3.5v4M15 3.5v4"/></svg></div><h3>Plus de rendez-vous qui se chevauchent</h3><p>Agenda et tâches ensemble, relié à Google Agenda.</p></div>
+    <div class="c"><div class="ic"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 3v8M5 3v5a2 2 0 0 0 4 0V3M7 11v10M16 3c-2 1-3 4-3 7h3v11"/></svg></div><h3>Tu manges bien sans y penser</h3><p>Plan repas, courses, recette avec ce qui reste au frigo.</p></div>
+    <div class="c"><div class="ic"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6.5 9v6M17.5 9v6M4 10.5v3M20 10.5v3M6.5 12h11"/></svg></div><h3>Le sport tient dans ta semaine</h3><p>Séance en direct, sets dictés, historique.</p></div>
+    <div class="c"><div class="ic"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-3.5 10.9c.6.5 1 1.2 1 2.1h5c0-.9.4-1.6 1-2.1A6 6 0 0 0 12 3z"/></svg></div><h3>Aucune idée perdue</h3><p>Tu notes comme ça vient, Claré range.</p></div>
+    <div class="c"><div class="ic"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19h16"/><path d="M6 16l4-5 3 3 5-7"/></svg></div><h3>Tu vois tes progrès, sans culpabiliser</h3><p>Le bilan de la semaine, et la suite proposée.</p></div>
   </div>
   <p style="margin-top:26px"><a class="btn s" href={L('/fonctionnalites/', here)}>Toutes les fonctionnalités</a></p>
 </div></section>
@@ -78,14 +65,11 @@ const app = { "@context": "https://schema.org", "@type": "SoftwareApplication", 
 <section id="tout-en-un" style="background:var(--bg1);border-block:1px solid var(--line)"><div class="wrap">
   <div class="lbl">Une appli au lieu de cinq</div>
   <h2 style="margin-top:12px;max-width:24ch">Un agenda, une appli de repas, une de sport, des notes… et toi au milieu pour faire le lien.</h2>
-  <p class="sub" style="margin-top:14px">Dans Claré, tout est au même endroit, et surtout tout se parle. C'est ce qu'aucune appli séparée ne peut faire.</p>
+  <p class="sub" style="margin-top:14px">Dans Claré, tout est au même endroit, et tout se parle.</p>
   <div class="g3">
-    <div class="c"><div class="ic"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="5.5" width="16" height="14" rx="2"/><path d="M4 10h16M9 3.5v4M15 3.5v4"/></svg></div><h3>Ton agenda règle tes repas</h3><p>Journée à trois rendez-vous ou plus : Claré prévoit des repas rapides ce jour-là. Jour de sport : la cible calorique monte.</p></div>
-    <div class="c"><div class="ic"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5.5 11a6.5 6.5 0 0 0 13 0M12 17.5V21"/></svg></div><h3>Une dictée, tout est rangé</h3><p>Tu vides ta tête en une fois. Claré en tire les idées, les rendez-vous et les dépenses, et te les propose chacun à sa place.</p></div>
-    <div class="c"><div class="ic"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="5.5" width="16" height="14" rx="2"/><path d="M4 10h16M9 3.5v4M15 3.5v4"/></svg></div><h3>Ta semaine alimente ton agenda</h3><p>Tu acceptes le brief du dimanche : ses tâches arrivent dans l'agenda. Un imprévu ? Tu le dis, Claré propose de tout recaler.</p></div>
-    <div class="c"><div class="ic"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 3L5 13.5h6L10 21l8-10.5h-6z"/></svg></div><h3>Ton énergie compte</h3><p>Trois jours d'affilée à plat dans ton journal : Claré te propose d'alléger une journée.</p></div>
-    <div class="c"><div class="ic"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 6.5A7 7 0 1 0 17 17.5"/><path d="M4 10.5h9M4 13.5h9"/></svg></div><h3>Ton chiffre guide tes actions</h3><p>En retard sur ton objectif du mois : l'accueil te propose des actions pour rattraper le rythme.</p></div>
-    <div class="c"><div class="ic"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 4.5h2l2.2 10h10l2-7H7"/><circle cx="9.5" cy="19" r="1.3"/><circle cx="17" cy="19" r="1.3"/></svg></div><h3>Ton plan fait tes courses</h3><p>La liste de courses sort du plan repas, pour le nombre de personnes à table. La prochaine séance, elle, part de tes séances passées.</p></div>
+    <div class="c"><div class="ic"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5.5 11a6.5 6.5 0 0 0 13 0M12 17.5V21"/></svg></div><h3>Une dictée, tout est rangé</h3><p>Idées, rendez-vous, dépenses : chacun à sa place.</p></div>
+    <div class="c"><div class="ic"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="5.5" width="16" height="14" rx="2"/><path d="M4 10h16M9 3.5v4M15 3.5v4"/></svg></div><h3>Ta semaine alimente ton agenda</h3><p>Le brief du dimanche accepté, les tâches sont dans l'agenda.</p></div>
+    <div class="c"><div class="ic"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 4.5h2l2.2 10h10l2-7H7"/><circle cx="9.5" cy="19" r="1.3"/><circle cx="17" cy="19" r="1.3"/></svg></div><h3>Ton plan fait tes courses</h3><p>La liste sort du plan repas, pour le nombre de personnes à table.</p></div>
   </div>
   <p class="sub" style="margin-top:22px;font-size:15px">Claré propose, tu valides : rien n'est modifié sans ton accord.</p>
 </div></section>
@@ -107,32 +91,17 @@ const app = { "@context": "https://schema.org", "@type": "SoftwareApplication", 
     <h2 style="margin-top:12px">ChatGPT répond quand tu demandes. Claré vient vers toi.</h2>
   </div>
   <div>
-    <p class="sub">Un assistant généraliste est parfait pour écrire, chercher, résumer. Mais chaque matin, c'est à toi de lui réexpliquer ta semaine et de lui demander un plan.</p>
-    <p class="sub" style="margin-top:14px">Claré fait une seule chose : tenir ton quotidien. Ton agenda, tes repas, tes séances et tes priorités y sont déjà rangés. Tu ouvres l'appli, ta journée est là. Beaucoup utilisent les deux : l'un pour produire, l'autre pour s'organiser.</p>
+    <p class="sub">ChatGPT, il faut lui réexpliquer ta semaine chaque matin. Claré la connaît déjà : tu ouvres l'appli, ta journée est là.</p>
     <p style="margin-top:18px"><a href={L('/alternative-chatgpt/', here)} style="color:var(--navy3);font-weight:700">Claré ou ChatGPT : la comparaison honnête →</a></p>
   </div>
 </div></section>
 
-<section style="background:var(--bg1);border-block:1px solid var(--line)"><div class="wrap split">
-  <div>
-    <div class="lbl">Il te connaît</div>
-    <h2 style="margin-top:12px">Cinq minutes pour faire connaissance, des semaines de temps gagné.</h2>
-    <p class="sub" style="margin-top:16px">Au départ, Claré te pose quelques questions. Plus il te connaît, plus ses propositions tombent juste.</p>
-  </div>
-  <ol class="steps">
-    <li><b>Ta situation</b><span>Ton activité, ta façon de travailler, ce qui te pèse le plus au quotidien.</span></li>
-    <li><b>Tes objectifs</b><span>Sport, alimentation, régime, jours d'entraînement, temps pour cuisiner, budget courses.</span></li>
-    <li><b>Tes lieux, quand tu veux</b><span>Domicile, bureau, lieux habituels : Claré te les suggère quand tu planifies un rendez-vous.</span></li>
-    <li><b>Ta première journée</b><span>L'accueil te propose déjà tes premières actions.</span></li>
-  </ol>
-</div></section>
 
 <section id="tarif"><div class="wrap split">
   <div>
     <div class="lbl">Tarif</div>
     <h2 style="margin-top:12px">Fais le calcul.</h2>
-    <p class="sub" style="margin-top:16px">Si tu passes trois heures par semaine à t'organiser, ce sont douze heures par mois que tu ne factures pas. À 50 € de l'heure, ça fait 600 € de temps perdu. Claré coûte 19,90 €.</p>
-    <p class="sub" style="margin-top:14px">Tu essaies d'abord : aucune carte demandée, rien n'est prélevé pendant l'essai.</p>
+    <p class="sub" style="margin-top:16px">3 h par semaine à t'organiser, c'est 600 € de temps non facturé par mois (à 50 € de l'heure). Claré coûte 19,90 €.</p>
     <p style="margin-top:18px"><a href={L('/tarif/', here)} style="color:var(--navy3);font-weight:700">Le détail du tarif →</a></p>
   </div>
   <div class="price">
