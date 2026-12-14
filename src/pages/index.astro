@@ -33,7 +33,18 @@ const app = { "@context": "https://schema.org", "@type": "SoftwareApplication", 
 <section id="video" style="padding-bottom:0"><div class="wrap" style="text-align:center">
   <div class="lbl">Claré en 30 secondes</div>
   <h2 style="margin-top:12px">Le dimanche, le matin, à table, le soir.</h2>
-  <div class="vid"><video src="/video/clare.mp4" poster="/video/poster.jpg" width="1080" height="1080" autoplay muted loop playsinline controls preload="metadata" aria-label="Présentation de Claré en 30 secondes : préparation de la semaine, briefing du matin, plan repas, journal du soir"></video></div>
+  <div class="vid"><video id="vid-clare" data-src="/video/clare.mp4" poster="/video/poster.jpg" width="1080" height="1080" muted loop playsinline controls preload="none" aria-label="Présentation de Claré en 30 secondes : préparation de la semaine, briefing du matin, plan repas, journal du soir"></video></div>
+<script is:inline>
+// La vidéo (2 Mo) ne se charge qu'une fois la page affichée et quand elle est à l'écran.
+(function(){var v=document.getElementById('vid-clare');if(!v)return;
+function go(){if(v.src)return;v.src=v.dataset.src;v.play().catch(function(){});}
+v.addEventListener('play',function(){if(!v.src)go();});v.addEventListener('click',go);
+window.addEventListener('load',function(){
+ if(navigator.connection&&navigator.connection.saveData)return;
+ if(!('IntersectionObserver' in window))return go();
+ var io=new IntersectionObserver(function(e){if(e[0].isIntersecting){go();io.disconnect();}},{threshold:.4});io.observe(v);});
+})();
+</script>
 </div></section>
 
 <section id="pourquoi"><div class="wrap split">
