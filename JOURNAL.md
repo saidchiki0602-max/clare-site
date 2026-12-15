@@ -1,6 +1,7 @@
 # Journal des modifications — clareapp.fr
 
 ## 15/12/2026
+- Appels à l'action : barre fixe en bas d'écran sur téléphone, sur toutes les pages (bouton « Essai gratuit 14 jours »). Pourquoi : le bouton du menu est caché sur mobile, aucun appel à l'action n'était visible pendant la lecture des pages longues (jusqu'à 20 écrans).
 - Référencement : description de la page Tarif ramenée sous 155 caractères.
 - Contrôle automatique : une description de plus de 155 caractères bloque désormais la mise en ligne.
 - Vidéo de l'accueil : l'image affichée avant le chargement de la vidéo montre maintenant l'appli (le briefing du matin) au lieu de répéter le titre de la page.
