@@ -1,5 +1,5 @@
 // Adresses de l'application. À changer ici seulement le jour où l'appli passe sur app.clareapp.fr.
-export const APP = 'https://clare-app-rho.vercel.app';
+export const APP = 'https://app.clareapp.fr';
 export const SIGNUP = APP + '/sign-up';
 export const SIGNIN = APP + '/sign-in';
 export const PRIVACY_APP = APP + '/privacy';

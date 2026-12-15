@@ -2,7 +2,7 @@
 // Barre d'action fixe en bas d'écran, téléphone uniquement. Le bouton du menu est caché sur mobile :
 // sans elle, aucun appel à l'action n'est visible pendant la lecture d'une page longue.
 const path = Astro.url.pathname;
-const href = 'https://clare-app-rho.vercel.app/sign-up';
+const href = 'https://app.clareapp.fr/sign-up';
 const cible = href.startsWith('/') && (path === href || path === href.replace(/\/$/, ''));
 const accueil = path === '/' || path === '';
 ---
