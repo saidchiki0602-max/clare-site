@@ -1,5 +1,8 @@
 # Journal des modifications — clareapp.fr
 
+## 18/12/2026
+- Guide « Charge mentale de l'entrepreneur » renforcé (13e sur Google) : tableau « une journée d'entrepreneur solo », section « Ce que Claré retire de votre tête » avec essai 14 jours et prix, 1 question FAQ. Pourquoi : règle « attirer des clients, pas des curieux » ; aucune recherche d'outil n'arrive encore sur le site.
+
 ## 15/12/2026
 - L'application passe sur app.clareapp.fr (au lieu de clare-app-rho.vercel.app) : tous les boutons « Essai gratuit 14 jours » du site et la barre mobile y mènent. L'ancienne adresse redirige automatiquement (redirection permanente). Pourquoi : une adresse technique vercel.app fait peu sérieux au moment de s'inscrire, et Google affichait encore une vieille copie avec « 7 jours d'essai ».
 - Appels à l'action : barre fixe en bas d'écran sur téléphone, sur toutes les pages (bouton « Essai gratuit 14 jours »). Pourquoi : le bouton du menu est caché sur mobile, aucun appel à l'action n'était visible pendant la lecture des pages longues (jusqu'à 20 écrans).
