@@ -1,0 +1,60 @@
+---
+import Base from '../layouts/Base.astro';
+import Faq from '../components/Faq.astro';
+import Final from '../components/Final.astro';
+import { L } from '../lib/links';
+import { SIGNUP } from '../lib/app';
+import d from '../data/pages/alternative-notion.json';
+const here = Astro.url.pathname;
+const rows: [string, string, string][] = [
+  ["À quoi il sert", "À presque tout : notes, documents, bases de données, projets, wiki d'équipe", "À une chose : organiser le quotidien d'un entrepreneur solo"],
+  ["Au départ", "Une page blanche, ou un modèle à adapter", "Cinq minutes de questions, puis ta journée est proposée"],
+  ["Qui range", "Toi : tu crées les pages, les tableaux, les vues", "Claré : tu dictes, il classe en tâches, rendez-vous, idées"],
+  ["Le matin", "Tu ouvres ton tableau de bord, si tu l'as construit", "L'accueil affiche les quelques actions du jour"],
+  ["Agenda", "Une application d'agenda de l'éditeur, reliée à Google Agenda", "Agenda intégré, relié à Google Agenda, conflits signalés"],
+  ["Repas, sport, vie perso", "Possible, si tu construis les pages pour", "Plan repas, liste de courses, séance de sport en direct : déjà là"],
+  ["Travail en équipe", "Oui, c'est l'un de ses points forts", "Non : Claré est fait pour une personne"],
+  ["Prix", "Une formule gratuite existe ; formules payantes selon l'usage", "19,90 € par mois, après 14 jours gratuits"],
+];
+---
+<Base title={d.title} description={d.description} path="/alternative-notion/">
+  <header class="ghero"><div class="wrap">
+    <div class="lbl">Comparatif</div>
+    <h1>Une alternative à Notion pour s'organiser sans rien construire</h1>
+    <p class="lead">Notion est un outil remarquable : on peut tout y bâtir. C'est aussi ce qui le rend lourd quand on travaille seul et qu'on veut juste savoir par quoi commencer ce matin. Si tu cherches une alternative à Notion pour tenir tes journées sans passer tes dimanches à refaire ton système, voici la différence.</p>
+  </div></header>
+  <article class="wrap"><div class="prose" style="max-width:860px">
+    <div class="tldr"><div class="lbl">L'essentiel</div><p><strong>Notion est une boîte à outils : tu construis ton organisation. Claré est un assistant : l'organisation est déjà faite.</strong> Avec Notion, tu décides de la structure, tu la remplis et tu l'entretiens. Avec Claré, tu dis les choses comme elles viennent ; il les range et te montre chaque matin les actions du jour. Notion reste le meilleur choix pour documenter, travailler à plusieurs ou bâtir un système sur mesure.</p></div>
+    <h2>Notion et Claré, côte à côte</h2>
+    <table><thead><tr><th></th><th>Notion</th><th>Claré</th></tr></thead><tbody>
+      {rows.map(([a, b, c]) => <tr><td><strong>{a}</strong></td><td>{b}</td><td>{c}</td></tr>)}
+    </tbody></table>
+    <p class="disc" style="margin-top:0">Comparaison d'usage établie le 18 décembre 2026. Les fonctions et les prix de Notion évoluent et dépendent de la formule choisie : vérifie sur le site de Notion.</p>
+    <h2>Ce que Notion fait mieux</h2>
+    <p>Soyons clairs. Pour écrire et ranger de la documentation, tenir une base de clients ou de projets avec tes propres colonnes, publier une page, ou travailler à plusieurs dans le même espace, Notion est l'outil qu'il te faut. Claré ne cherche pas à le concurrencer là-dessus.</p>
+    <p>Et si tu aimes construire ton système, que tu y prends plaisir et que tu le tiens à jour, garde-le.</p>
+    <h2>Pourquoi on cherche une alternative à Notion</h2>
+    <ul>
+      <li><strong>La page blanche.</strong> Il faut décider de tout avant de noter la première tâche.</li>
+      <li><strong>L'entretien.</strong> Un système qu'on a bâti soi-même, il faut le tenir à jour. Quand la semaine est chargée, c'est la première chose qui saute.</li>
+      <li><strong>Le bricolage qui remplace le travail.</strong> Refaire son tableau de bord donne l'impression d'avancer.</li>
+      <li><strong>Rien ne vient à toi.</strong> L'outil contient tout, mais c'est toi qui dois aller chercher ce qui compte aujourd'hui.</li>
+    </ul>
+    <h2>Ce que Claré fait différemment</h2>
+    <ul>
+      <li><strong>Rien à construire.</strong> Les écrans existent déjà : accueil, agenda, tâches, repas, sport, idées, journal.</li>
+      <li><strong>Rien à ranger.</strong> Tu dictes ou tu écris ; Claré classe.</li>
+      <li><strong>Rien à aller chercher.</strong> Chaque matin, les quelques actions du jour sont proposées.</li>
+      <li><strong>Des rituels.</strong> Le brief du matin, le vide-tête du soir, la préparation du dimanche.</li>
+      <li><strong>Pro et perso ensemble</strong>, sans avoir à créer deux espaces.</li>
+    </ul>
+    <h2>Lequel choisir ?</h2>
+    <p><strong>Tu veux un espace pour tout documenter</strong>, seul ou à plusieurs : Notion.</p>
+    <p><strong>Tu veux arrêter de tout porter de tête</strong> sans rien construire : Claré.</p>
+    <p><strong>Tu veux les deux</strong> : garde Notion pour tes documents et tes bases, et laisse Claré tenir tes journées.</p>
+    <div class="cta-g"><div><h3>Le plus simple, c'est de comparer toi-même</h3><p>14 jours gratuits, sans carte bancaire. Rien à construire avant de commencer : cinq minutes de questions, et ta première journée est proposée.</p></div><a class="btn g" href={SIGNUP}>Essayer Claré</a></div>
+    <p style="margin-top:24px">À lire aussi : <a href={L('/alternative-chatgpt/', here)}>Claré ou ChatGPT</a>, <a href={L('/application-pour-s-organiser/', here)}>quelle application pour s'organiser</a> et <a href={L('/fonctionnalites/', here)}>toutes les fonctionnalités de Claré</a>.</p>
+  </div></article>
+  <Faq items={d.faq as [string, string][]} title="Claré et Notion : tes questions" />
+  <Final />
+</Base>

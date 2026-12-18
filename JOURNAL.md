@@ -1,6 +1,8 @@
 # Journal des modifications — clareapp.fr
 
 ## 18/12/2026
+- 3 nouvelles pages visant des recherches d'outil (100 à 1 000 recherches/mois chacune, planificateur Google) : « Assistant personnel IA », « Quelle application pour s'organiser », « Alternative à Notion ». Pourquoi : aucune recherche d'outil n'arrivait sur le site, seulement des curieux (routine matinale, GTD). Ajoutées au sitemap, à llms.txt et au pied de page.
+- Téléphone : le tableau à 4 colonnes du comparatif s'affiche en fiches.
 - Guide « Charge mentale de l'entrepreneur » renforcé (13e sur Google) : tableau « une journée d'entrepreneur solo », section « Ce que Claré retire de votre tête » avec essai 14 jours et prix, 1 question FAQ. Pourquoi : règle « attirer des clients, pas des curieux » ; aucune recherche d'outil n'arrive encore sur le site.
 
 ## 15/12/2026

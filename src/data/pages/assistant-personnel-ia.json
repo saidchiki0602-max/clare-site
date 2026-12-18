@@ -1,0 +1,30 @@
+{
+  "title": "Assistant personnel IA : ce qu'il fait à ta place",
+  "description": "Assistant personnel IA : les quatre familles d'outils, ce qu'ils font vraiment, leurs limites, et cinq questions pour choisir quand on travaille seul.",
+  "faq": [
+    [
+      "Qu'est-ce qu'un assistant personnel IA ?",
+      "Un logiciel qui utilise l'intelligence artificielle pour t'aider au quotidien. Le terme recouvre des outils très différents : certains répondent à des questions, d'autres organisent tes tâches, ton agenda et ta semaine."
+    ],
+    [
+      "Quel assistant personnel IA choisir quand on est indépendant ?",
+      "Cela dépend de ce qui te pèse. Si c'est produire (écrire, résumer, chercher), un assistant généraliste. Si c'est tout porter de tête (tâches, rendez-vous, vie perso), un assistant d'organisation comme Claré. Beaucoup d'indépendants utilisent les deux."
+    ],
+    [
+      "Un assistant personnel IA peut-il gérer mon agenda ?",
+      "Certains, oui. Claré se relie à Google Agenda : tes événements apparaissent dans l'appli, les conflits sont signalés, et tes tâches sont posées dans les créneaux libres quand tu prépares ta semaine."
+    ],
+    [
+      "Est-ce que l'assistant agit sans me demander ?",
+      "Avec Claré, non. Tout ce que l'IA propose est validé par toi avant d'être appliqué."
+    ],
+    [
+      "Combien coûte un assistant personnel IA ?",
+      "Les prix varient selon les outils et les formules. Claré coûte 19,90 € par mois, sans engagement, après 14 jours d'essai gratuit sans carte bancaire."
+    ],
+    [
+      "Mes données sont-elles en sécurité ?",
+      "Regarde, pour chaque outil, où vont tes données et si tu peux les récupérer. Avec Claré, tu peux exporter toutes tes données ou supprimer ton compte toi-même, depuis les réglages."
+    ]
+  ]
+}

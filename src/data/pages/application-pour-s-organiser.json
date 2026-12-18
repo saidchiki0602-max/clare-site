@@ -1,0 +1,30 @@
+{
+  "title": "Application pour s'organiser quand on travaille seul",
+  "description": "Quelle application pour s'organiser ? To-do list, agenda, notes, assistant IA : ce que fait chaque famille, ses limites, et laquelle choisir en solo.",
+  "faq": [
+    [
+      "Quelle est la meilleure application pour s'organiser ?",
+      "Celle qui te fait surveiller un seul endroit. Si tu as surtout des rendez-vous, un agenda suffit. Si tu portes des dizaines de choses de tête, pro et perso mêlés, il te faut un outil qui reçoit tout et te ressort les actions du jour."
+    ],
+    [
+      "Une application de to-do list suffit-elle pour un indépendant ?",
+      "Pour noter, oui. Pour s'organiser, rarement : la liste ne voit pas ton agenda, ne te dit pas par quoi commencer, et laisse de côté la vie perso. C'est toi qui fais le tri chaque matin."
+    ],
+    [
+      "Existe-t-il une application gratuite pour s'organiser ?",
+      "Oui, beaucoup de listes de tâches, d'agendas et d'espaces de notes ont une formule gratuite. Claré est payant, 19,90 € par mois, après 14 jours d'essai gratuit sans carte bancaire."
+    ],
+    [
+      "Faut-il une application pour le pro et une pour le perso ?",
+      "Pour les horaires, sépare. Pour la liste, non : c'est la même tête qui porte le rendez-vous client et les courses. Deux applis, c'est deux endroits à surveiller."
+    ],
+    [
+      "Claré remplace-t-il mon agenda ?",
+      "Non, il s'y relie. Tes événements Google Agenda apparaissent dans Claré, qui signale les conflits et pose tes tâches dans les créneaux libres."
+    ],
+    [
+      "Combien de temps pour savoir si une appli me convient ?",
+      "Deux semaines suffisent. Le critère : est-ce que j'y pense moins le soir ? Si la réponse est non, change d'outil plutôt que de t'obstiner."
+    ]
+  ]
+}

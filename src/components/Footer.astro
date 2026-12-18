@@ -6,7 +6,7 @@ const here = Astro.url.pathname;
 ---
 <footer><div class="wrap">
   <span>Claré, l'assistant perso des entrepreneurs solo — un produit <a href="https://kaertgroupe.com/">Kaërt Groupe</a>, Bretagne</span>
-  <span><a href={L('/fonctionnalites/', here)}>Fonctionnalités</a> · <a href={L('/tarif/', here)}>Tarif</a> · <a href={L('/alternative-chatgpt/', here)}>Claré ou ChatGPT</a> · <a href={L('/notre-histoire/', here)}>Notre histoire</a> · <a href={L('/questions/', here)}>Questions</a> · <a href={L('/guides/', here)}>Guides</a>{guides.map((g) => <> · <a href={L(`/guides/${g.slug}/`, here)}>{g.short}</a></>)}</span>
+  <span><a href={L('/fonctionnalites/', here)}>Fonctionnalités</a> · <a href={L('/tarif/', here)}>Tarif</a> · <a href={L('/alternative-chatgpt/', here)}>Claré ou ChatGPT</a> · <a href={L('/alternative-notion/', here)}>Claré ou Notion</a> · <a href={L('/assistant-personnel-ia/', here)}>Assistant personnel IA</a> · <a href={L('/application-pour-s-organiser/', here)}>Application pour s'organiser</a> · <a href={L('/notre-histoire/', here)}>Notre histoire</a> · <a href={L('/questions/', here)}>Questions</a> · <a href={L('/guides/', here)}>Guides</a>{guides.map((g) => <> · <a href={L(`/guides/${g.slug}/`, here)}>{g.short}</a></>)}</span>
   <span><a href={SIGNIN}>Se connecter</a> · <a href={L('/mentions-legales/', here)}>Mentions légales</a> · <a href={L('/confidentialite/', here)}>Confidentialité</a> · <a href={CGU_APP}>Conditions d'utilisation</a></span>
   <span style="flex-basis:100%;padding-top:14px;border-top:1px solid var(--line)">Kaërt Groupe, SASU au capital de 1 000 € · SIREN 928 700 087 · RCS Rennes · Bretagne · <a href="mailto:contact@clareapp.fr">contact@clareapp.fr</a></span>
 </div></footer>

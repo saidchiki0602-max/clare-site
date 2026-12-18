@@ -1,0 +1,62 @@
+---
+import Base from '../layouts/Base.astro';
+import Faq from '../components/Faq.astro';
+import Final from '../components/Final.astro';
+import { L } from '../lib/links';
+import { SIGNUP } from '../lib/app';
+import d from '../data/pages/assistant-personnel-ia.json';
+const here = Astro.url.pathname;
+const rows: [string, string, string][] = [
+  ["Assistant généraliste", "Tu poses une question, il répond : rédiger, résumer, chercher, expliquer", "Il attend ta demande. Il faut lui réexpliquer ta situation, ou configurer sa mémoire"],
+  ["Assistant intégré à une suite", "Il travaille dans tes mails, tes documents, ton agenda d'entreprise", "Pensé pour le travail de bureau en équipe, pas pour la vie d'une personne seule"],
+  ["Assistant vocal du téléphone", "Un minuteur, un rappel, un appel, la météo", "Des commandes courtes, pas de vue d'ensemble de ta semaine"],
+  ["Assistant d'organisation", "Il tient ta journée et ta semaine : tâches, rendez-vous, repas, sport", "Il ne rédige pas tes documents et ne fait pas de recherches à ta place"],
+];
+---
+<Base title={d.title} description={d.description} path="/assistant-personnel-ia/">
+  <header class="ghero"><div class="wrap">
+    <div class="lbl">Guide</div>
+    <h1>Assistant personnel IA : ce qu'il fait vraiment à ta place</h1>
+    <p class="lead">« Assistant personnel IA » désigne aujourd'hui des outils très différents. Certains répondent à des questions, d'autres tiennent ton agenda. Avant d'en payer un, voici ce que chaque famille fait, ce qu'elle ne fait pas, et comment choisir quand on travaille seul.</p>
+  </div></header>
+  <article class="wrap"><div class="prose" style="max-width:860px">
+    <div class="tldr"><div class="lbl">L'essentiel</div><p><strong>Un assistant personnel IA ne fait pas ton travail : il t'évite d'y penser.</strong> Il y a quatre familles : le généraliste qui répond, l'assistant intégré à une suite de bureau, l'assistant vocal du téléphone, et l'assistant d'organisation qui tient ta journée. Pour un entrepreneur solo, la bonne question n'est pas « lequel est le plus intelligent ? » mais « lequel m'enlève le plus de choses de la tête ? ».</p></div>
+    <h2>Les quatre familles d'assistants personnels IA</h2>
+    <table><thead><tr><th>Famille</th><th>Ce qu'il fait bien</th><th>Sa limite</th></tr></thead><tbody>
+      {rows.map(([a, b, c]) => <tr><td><strong>{a}</strong></td><td>{b}</td><td>{c}</td></tr>)}
+    </tbody></table>
+    <p class="disc" style="margin-top:0">Tableau établi le 18 décembre 2026. Ces outils évoluent vite : vérifie les fonctions à jour sur le site de chaque éditeur.</p>
+    <h2>Ce qu'un assistant personnel IA peut faire pour toi</h2>
+    <ul>
+      <li><strong>Recevoir tout ce qui te passe par la tête</strong>, à la voix ou à l'écrit, sans que tu aies à choisir où le ranger.</li>
+      <li><strong>Ranger</strong> : ce qui est une tâche, un rendez-vous, une idée, une dépense.</li>
+      <li><strong>Te ressortir la bonne chose au bon moment</strong> : ce matin, ces trois actions ; jeudi, cette relance.</li>
+      <li><strong>Préparer</strong> : ta semaine, tes repas, tes séances de sport, à partir de ce qu'il sait déjà de toi.</li>
+    </ul>
+    <h2>Ce qu'il ne fait pas</h2>
+    <p>Autant le dire avant que tu paies. Un assistant personnel IA ne décide pas à ta place, ne connaît de toi que ce que tu lui donnes, et peut se tromper : relis ce qu'il propose. Aucun ne remplace un comptable, un médecin ou un associé.</p>
+    <p>Claré, en particulier, ne répond pas à tes mails et ne passe pas d'appels à ta place. Il organise ; il ne produit pas. Et rien de ce qu'il propose n'est appliqué sans que tu l'aies validé.</p>
+    <h2>Cinq questions pour choisir quand on travaille seul</h2>
+    <ol>
+      <li><strong>Dois-je lui demander, ou me propose-t-il ?</strong> Un outil qu'il faut interroger chaque matin est une tâche de plus.</li>
+      <li><strong>Dois-je tout lui réexpliquer ?</strong> Ton régime, tes horaires, tes priorités : une fois, pas chaque jour.</li>
+      <li><strong>Voit-il mon agenda ?</strong> Sans lui, il te proposera une tâche à l'heure d'un rendez-vous.</li>
+      <li><strong>Mélange-t-il le pro et le perso ?</strong> C'est la même tête qui porte le devis à envoyer et les courses.</li>
+      <li><strong>Est-ce que j'y pense moins depuis que je l'utilise ?</strong> C'est le seul test qui compte. Il se fait en deux semaines.</li>
+    </ol>
+    <h2>Claré : un assistant personnel IA fait pour une seule chose</h2>
+    <p>Claré appartient à la quatrième famille. Il est fait pour l'entrepreneur qui travaille seul, et il ne fait qu'une chose : tenir tes journées.</p>
+    <ul>
+      <li><strong>Le matin</strong>, l'accueil te montre les quelques actions du jour, à partir de ton agenda, de tes tâches et de tes objectifs.</li>
+      <li><strong>Dans la journée</strong>, tu dictes ce qui arrive. Claré range : tâche, rendez-vous, idée.</li>
+      <li><strong>Ton agenda</strong> est relié à Google Agenda, et les conflits entre rendez-vous sont signalés.</li>
+      <li><strong>Le soir</strong>, le vide-tête : tu poses ce qui reste, tu notes ton énergie, ton humeur, tes dépenses.</li>
+      <li><strong>Le dimanche</strong>, la semaine se prépare en une fois : priorités, repas, sport.</li>
+    </ul>
+    <p>Pour rédiger, résumer ou chercher, garde ton assistant généraliste : les deux se complètent. Le détail est dans <a href={L('/alternative-chatgpt/', here)}>Claré ou ChatGPT</a>.</p>
+    <div class="cta-g"><div><h3>Deux semaines pour répondre à la cinquième question</h3><p>14 jours gratuits, sans carte bancaire, puis 19,90 € par mois sans engagement. Si tu n'y penses pas moins le soir, tu n'as rien à annuler.</p></div><a class="btn g" href={SIGNUP}>Essayer Claré</a></div>
+    <p style="margin-top:24px">À lire aussi : <a href={L('/fonctionnalites/', here)}>toutes les fonctionnalités de Claré</a>, <a href={L('/application-pour-s-organiser/', here)}>quelle application pour s'organiser</a> et <a href={L('/alternative-notion/', here)}>Claré ou Notion</a>.</p>
+  </div></article>
+  <Faq items={d.faq as [string, string][]} title="Assistant personnel IA : tes questions" />
+  <Final />
+</Base>

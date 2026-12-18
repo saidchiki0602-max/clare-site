@@ -1,0 +1,59 @@
+---
+import Base from '../layouts/Base.astro';
+import Faq from '../components/Faq.astro';
+import Final from '../components/Final.astro';
+import { L } from '../lib/links';
+import { SIGNUP } from '../lib/app';
+import d from '../data/pages/application-pour-s-organiser.json';
+const here = Astro.url.pathname;
+const rows: [string, string, string, string][] = [
+  ["Liste de tâches (to-do list)", "Noter et cocher", "Simple, rapide, souvent gratuite", "La liste s'allonge. Rien ne te dit par quoi commencer, ni quand"],
+  ["Agenda", "Poser des rendez-vous à une heure", "Tu vois ta journée d'un coup d'œil", "Ce qui n'a pas d'heure n'y entre pas : les tâches restent dans ta tête"],
+  ["Notes et espaces à construire", "Tout ranger dans des pages et des tableaux", "Très souple : tu bâtis ton propre système", "Il faut le bâtir, puis l'entretenir. C'est un projet en soi"],
+  ["Assistant IA généraliste", "Répondre à ce que tu lui demandes", "Excellent pour écrire, résumer, chercher", "Il attend ta demande et ne tient pas ta semaine"],
+  ["Assistant d'organisation", "Recevoir, ranger, proposer", "Tu dictes, il range et te montre les actions du jour", "Il fait une seule chose. Pour produire, il te faut autre chose"],
+];
+---
+<Base title={d.title} description={d.description} path="/application-pour-s-organiser/">
+  <header class="ghero"><div class="wrap">
+    <div class="lbl">Comparatif</div>
+    <h1>Quelle application pour s'organiser quand on travaille seul ?</h1>
+    <p class="lead">Liste de tâches, agenda, notes, assistant IA : il existe des centaines d'applications pour s'organiser, et tu en as sûrement déjà essayé trois. Le problème vient rarement de l'appli. Il vient du fait qu'on choisit un outil sans savoir quel travail on veut lui confier.</p>
+  </div></header>
+  <article class="wrap"><div class="prose" style="max-width:860px">
+    <div class="tldr"><div class="lbl">L'essentiel</div><p><strong>Une application pour s'organiser ne vaut que si tu y penses moins.</strong> Il y a cinq familles : la liste de tâches, l'agenda, l'espace de notes à construire, l'assistant IA généraliste et l'assistant d'organisation. Les trois premières rangent ce que tu y mets. Les deux dernières travaillent pour toi, chacune sur un terrain différent. Quand on travaille seul, le bon critère est simple : <strong>combien d'endroits dois-je surveiller ?</strong> La réponse doit être un.</p></div>
+    <h2>Les cinq familles d'applications pour s'organiser</h2>
+    <div><table class="stk"><thead><tr><th>Famille</th><th>Ce qu'elle fait</th><th>Son point fort</th><th>Sa limite</th></tr></thead><tbody>
+      {rows.map(([a, b, c, e]) => <tr><td><strong>{a}</strong></td><td data-l="Ce qu'elle fait">{b}</td><td data-l="Son point fort">{c}</td><td data-l="Sa limite">{e}</td></tr>)}
+    </tbody></table></div>
+    <p class="disc" style="margin-top:0">Comparaison par famille d'outils, établie le 18 décembre 2026. Chaque application a ses particularités : vérifie sur le site de l'éditeur.</p>
+    <h2>Pourquoi ta liste de tâches ne suffit pas</h2>
+    <p>Une application de to-do list fait très bien ce qu'on lui demande : garder une liste. Mais quand on travaille seul, la liste n'est pas le problème. Le problème, c'est qu'il y en a quatre : les tâches dans une appli, les rendez-vous dans l'agenda, les idées dans les notes du téléphone, et le reste dans la tête.</p>
+    <p>Chaque matin, c'est toi qui fais le tri : qu'est-ce qui est urgent, qu'est-ce qui tient dans la journée, qu'est-ce que j'ai oublié ? Ce tri est un travail. C'est lui qui fatigue, pas les tâches.</p>
+    <h2>Les trois questions à te poser avant de choisir</h2>
+    <ol>
+      <li><strong>Est-ce que je veux ranger, ou qu'on range pour moi ?</strong> Si tu aimes bâtir ton système, un espace de notes te plaira. Si tu n'as pas ce temps, il te faut un outil déjà rangé.</li>
+      <li><strong>Est-ce que l'appli voit mon agenda ?</strong> Des tâches sans les rendez-vous, c'est une moitié de journée.</li>
+      <li><strong>Est-ce qu'elle prend aussi ma vie perso ?</strong> Le contrôle technique et le dîner occupent la même tête que le devis à envoyer.</li>
+    </ol>
+    <h2>Quelle application selon ta situation</h2>
+    <p><strong>Tu as peu de choses à suivre</strong>, et surtout des rendez-vous : ton agenda suffit, avec une liste simple à côté.</p>
+    <p><strong>Tu aimes construire tes propres tableaux</strong> et tu as du temps pour ça : un espace de notes. Voir <a href={L('/alternative-notion/', here)}>Claré ou Notion</a>.</p>
+    <p><strong>Tu veux surtout produire plus vite</strong> : un assistant généraliste. Voir <a href={L('/alternative-chatgpt/', here)}>Claré ou ChatGPT</a>.</p>
+    <p><strong>Tu portes tout de tête et tu veux arrêter</strong> : un assistant d'organisation.</p>
+    <h2>Claré : une application pour s'organiser où il n'y a rien à ranger</h2>
+    <p>Claré est un assistant d'organisation pour l'entrepreneur qui travaille seul. Tu lui dis les choses comme elles viennent, à la voix ou à l'écrit, et c'est lui qui range.</p>
+    <ul>
+      <li><strong>Un seul endroit</strong> : tâches, rendez-vous, idées, repas, sport, pro et perso.</li>
+      <li><strong>Ton agenda Google</strong> est relié ; les conflits sont signalés.</li>
+      <li><strong>Chaque matin</strong>, les quelques actions du jour, pas la liste entière.</li>
+      <li><strong>Un mode focus</strong> pour avancer sur une tâche sans regarder le reste.</li>
+      <li><strong>Chaque dimanche</strong>, la semaine préparée en une fois.</li>
+    </ul>
+    <p>Ce que Claré ne fait pas : il ne remplace pas un outil de facturation, ni un outil d'équipe. C'est un assistant pour une personne.</p>
+    <div class="cta-g"><div><h3>Le seul test valable : deux semaines</h3><p>14 jours gratuits, sans carte bancaire, puis 19,90 € par mois sans engagement. Si au bout de deux semaines tu surveilles encore quatre endroits, arrête.</p></div><a class="btn g" href={SIGNUP}>Essayer Claré</a></div>
+    <p style="margin-top:24px">À lire aussi : <a href={L('/fonctionnalites/', here)}>toutes les fonctionnalités de Claré</a>, <a href={L('/assistant-personnel-ia/', here)}>ce que fait un assistant personnel IA</a> et le guide <a href={L('/guides/gestion-du-temps-independant/', here)}>mieux gérer son temps quand on est indépendant</a>.</p>
+  </div></article>
+  <Faq items={d.faq as [string, string][]} title="S'organiser avec une application : tes questions" />
+  <Final />
+</Base>

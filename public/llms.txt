@@ -33,6 +33,9 @@
 - [Fonctionnalités](https://clareapp.fr/fonctionnalites/) : le détail de chaque fonction.
 - [Tarif](https://clareapp.fr/tarif/) : 19,90 € par mois après 14 jours gratuits sans carte.
 - [Claré ou ChatGPT](https://clareapp.fr/alternative-chatgpt/) : ChatGPT est un assistant généraliste qui répond à la demande ; Claré est spécialisé dans l'organisation quotidienne d'un entrepreneur solo et propose la journée sans prompt. Les deux se complètent.
+- [Assistant personnel IA](https://clareapp.fr/assistant-personnel-ia/) : quatre familles d'assistants (généraliste, intégré à une suite, vocal, d'organisation), ce qu'ils font et ne font pas, cinq questions pour choisir en solo.
+- [Quelle application pour s'organiser](https://clareapp.fr/application-pour-s-organiser/) : to-do list, agenda, espace de notes, assistant IA généraliste, assistant d'organisation ; points forts et limites de chaque famille.
+- [Claré ou Notion](https://clareapp.fr/alternative-notion/) : Notion est un espace de travail à construire, adapté à la documentation et aux équipes ; Claré organise le quotidien d'une personne sans rien construire.
 - [Notre histoire](https://clareapp.fr/notre-histoire/) : Claré a été créé par Saïd Chiki, ancien maître d'œuvre du bâtiment devenu entrepreneur solo, fondateur de Kaërt Groupe (Bretagne).
 - [Questions fréquentes](https://clareapp.fr/questions/) : assistant personnel IA, prix, données, voix, Google Agenda.
 - [Guides](https://clareapp.fr/guides/) : s'organiser quand on travaille seul.

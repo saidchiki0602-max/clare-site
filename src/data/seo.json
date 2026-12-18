@@ -197,5 +197,38 @@
     ],
     "intention": "Un visiteur, un journaliste ou une IA qui veut savoir qui est derrière Claré avant de s'inscrire ou de citer.",
     "pourquoi": "Page de confiance : les moteurs et les IA cherchent qui édite un produit récent. Le récit du fondateur est aussi l'argument que la concurrence ne peut pas copier."
+  },
+  "assistant-personnel-ia": {
+    "requete": "assistant personnel IA",
+    "variantes": [
+      "assistant IA personnel",
+      "assistant personnel intelligence artificielle",
+      "assistant IA pour indépendant",
+      "quel assistant IA choisir"
+    ],
+    "intention": "Quelqu'un qui cherche un assistant IA pour l'aider au quotidien et compare les types d'outils.",
+    "pourquoi": "« assistant personnel ia » : 100-1 000 recherches/mois, concurrence moyenne (planificateur Google, 18 déc. 2026). Recherche d'outil, donc futur client."
+  },
+  "application-pour-s-organiser": {
+    "requete": "application pour s'organiser",
+    "variantes": [
+      "application to do list",
+      "appli pour s'organiser",
+      "application organisation",
+      "meilleure application pour s'organiser"
+    ],
+    "intention": "Quelqu'un qui cherche une appli pour s'organiser et compare les solutions.",
+    "pourquoi": "« application pour s'organiser » et « application to do list » : 100-1 000 recherches/mois chacune (planificateur Google, 18 déc. 2026). Comparatif par famille d'outils, honnête."
+  },
+  "alternative-notion": {
+    "requete": "alternative Notion",
+    "variantes": [
+      "alternative à Notion",
+      "Claré ou Notion",
+      "remplacer Notion",
+      "Notion trop compliqué"
+    ],
+    "intention": "Quelqu'un qui utilise ou a essayé Notion et cherche plus simple pour s'organiser.",
+    "pourquoi": "« alternative notion » : 100-1 000 recherches/mois, concurrence moyenne (planificateur Google, 18 déc. 2026). Même modèle que la page ChatGPT."
   }
 }
