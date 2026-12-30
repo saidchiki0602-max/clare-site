@@ -1,5 +1,10 @@
 # Journal des modifications — clareapp.fr
 
+## 30 décembre 2026 — contrôle qualité commun (82 critères)
+- Nouveau dossier `controle/`, identique sur tous les sites du groupe : fichiers, affichage dans un vrai navigateur, site publié. Les réglages du site sont dans `controle/reglages.json`.
+- Titre de la page Guides remis au bon niveau pour Google, sans changement visible.
+- Le site indique qu'il est prévu pour un fond clair, pour rester lisible quand le téléphone force le mode sombre.
+
 ## 18/12/2026
 - 3 nouvelles pages visant des recherches d'outil (100 à 1 000 recherches/mois chacune, planificateur Google) : « Assistant personnel IA », « Quelle application pour s'organiser », « Alternative à Notion ». Pourquoi : aucune recherche d'outil n'arrivait sur le site, seulement des curieux (routine matinale, GTD). Ajoutées au sitemap, à llms.txt et au pied de page.
 - Téléphone : le tableau à 4 colonnes du comparatif s'affiche en fiches.

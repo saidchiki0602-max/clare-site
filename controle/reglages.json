@@ -1,0 +1,34 @@
+{
+  "_note": "Réglages du contrôle qualité pour CE site. Les autres fichiers du dossier controle/ sont identiques sur tous les sites.",
+  "commerceLocal": false,
+  "telephone": "",
+  "adresse": {},
+  "anciennesMarques": [],
+  "redirections": {},
+  "site": "https://clareapp.fr",
+  "nom": "Claré",
+  "marque": "Claré",
+  "liensAction": [
+    "https://app.clareapp.fr"
+  ],
+  "pagesLegales": [
+    "404",
+    "mentions-legales",
+    "confidentialite"
+  ],
+  "pagesSansRecherche": [
+    "notre-histoire"
+  ],
+  "domaineEmail": "",
+  "reassurance": [
+    [
+      "qui est derrière",
+      "fondateur|Saïd|Kaërt"
+    ],
+    [
+      "comment vous joindre",
+      "contact@|href=\"tel:|mailto:"
+    ]
+  ],
+  "recherches": "src/data/seo.json"
+}
