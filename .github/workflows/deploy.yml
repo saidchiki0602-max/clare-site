@@ -29,7 +29,7 @@ jobs:
       - name: Contrôle des fichiers (82 critères)
         run: node controle/fichiers.mjs dist
         env:
-          PUBLIC_SUPABASE_ANON: ${{ secrets.PUBLIC_SUPABASE_ANON }}
+          PUBLIC_SUPABASE_ANON: integree # la mesure est dans le code : sa présence est contrôlée
       - name: Contrôle à l'écran (téléphone, tablette, ordinateur)
         run: node controle/ecran.mjs dist
       - uses: actions/upload-pages-artifact@v3

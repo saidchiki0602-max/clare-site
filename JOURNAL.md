@@ -1,6 +1,7 @@
 # Journal des modifications — clareapp.fr
 
 ## 30 décembre 2026 — contrôle qualité commun (82 critères)
+- Mesure des visites sans cookie, la même que sur les autres sites du groupe ; page confidentialité mise à jour. Pourquoi : savoir combien de personnes viennent, d'où, et sur quoi elles cliquent.
 - Nouveau dossier `controle/`, identique sur tous les sites du groupe : fichiers, affichage dans un vrai navigateur, site publié. Les réglages du site sont dans `controle/reglages.json`.
 - Titre de la page Guides remis au bon niveau pour Google, sans changement visible.
 - Le site indique qu'il est prévu pour un fond clair, pour rester lisible quand le téléphone force le mode sombre.

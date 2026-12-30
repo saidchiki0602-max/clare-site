@@ -30,5 +30,6 @@
       "contact@|href=\"tel:|mailto:"
     ]
   ],
-  "recherches": "src/data/seo.json"
+  "recherches": "src/data/seo.json",
+  "mesure": "evenements_sites"
 }
