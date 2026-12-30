@@ -1,6 +1,8 @@
 # Journal des modifications — clareapp.fr
 
 ## 30 décembre 2026 — contrôle qualité commun (82 critères)
+- Comptage des visites plus juste : une visite compte après un geste (doigt, souris, clavier) ou 5 secondes de page affichée, pour écarter une bonne partie des robots. Un appareil peut être exclu : adresse du site suivie de `#ne-pas-compter-partout` (tous les sites, l'un après l'autre), annulation par `#me-compter`. Les chiffres d'avant cette date ne sont pas comparables.
+- Page confidentialité : lien « ne pas compter mes visites », ouvert à tous les visiteurs.
 - Mesure des visites sans cookie, la même que sur les autres sites du groupe ; page confidentialité mise à jour. Pourquoi : savoir combien de personnes viennent, d'où, et sur quoi elles cliquent.
 - Nouveau dossier `controle/`, identique sur tous les sites du groupe : fichiers, affichage dans un vrai navigateur, site publié. Les réglages du site sont dans `controle/reglages.json`.
 - Titre de la page Guides remis au bon niveau pour Google, sans changement visible.
