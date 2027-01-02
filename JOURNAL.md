@@ -1,5 +1,9 @@
 # Journal des modifications — clareapp.fr
 
+## 2 janvier 2027 — contrôle des grands titres (préparé, en attente de l'accord de Saïd)
+- Nouveau contrôle à chaque mise en ligne (`controle/titres.mjs`, le même sur tous les sites du groupe) : une page nouvelle, ou un grand titre (H1) modifié, est bloqué si le titre porte une suite après le mot-clé (deux-points, question, tiret), dépasse 8 mots ou 60 caractères, ou n'a pas de phrase dessous. Méthode SaaS, étape 3 : sur une page intérieure, le H1 est le mot-clé seul.
+- Aucune page ne change. Les 15 pages déjà en ligne qui ne suivent pas cette règle gardent leur grand titre (liste dans `controle/titres-connus.json`) : on ne touche pas au H1 d'une page déjà référencée.
+
 ## 30 décembre 2026 — contrôle qualité commun (82 critères)
 - Comptage des visites plus juste : une visite compte après un geste (doigt, souris, clavier) ou 5 secondes de page affichée, pour écarter une bonne partie des robots. Un appareil peut être exclu : adresse du site suivie de `#ne-pas-compter-partout` (tous les sites, l'un après l'autre), annulation par `#me-compter`. Les chiffres d'avant cette date ne sont pas comparables.
 - Page confidentialité : lien « ne pas compter mes visites », ouvert à tous les visiteurs.

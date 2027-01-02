@@ -30,6 +30,8 @@ jobs:
         run: node controle/fichiers.mjs dist
         env:
           PUBLIC_SUPABASE_ANON: integree # la mesure est dans le code : sa présence est contrôlée
+      - name: Contrôle des grands titres (le mot-clé seul, méthode étape 3)
+        run: node controle/titres.mjs dist
       - name: Contrôle à l'écran (téléphone, tablette, ordinateur)
         run: node controle/ecran.mjs dist
       - uses: actions/upload-pages-artifact@v3
